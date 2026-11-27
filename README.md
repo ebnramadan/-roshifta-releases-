@@ -1,1 +1,15 @@
-# -roshifta-releases-
+# Roshifta downloads
+
+This public repository contains Windows installers, ZIPs, checksums and signed update metadata. Application source and pharmacy records are not published here.
+
+[Latest Windows installer](https://github.com/ebnramadan/-roshifta-releases-/releases/latest/download/RoshiftaSetup.exe) · [All releases](https://github.com/ebnramadan/-roshifta-releases-/releases)
+
+Back up in Settings, save your work and Exit Roshifta before a manual installation. Install over the existing copy; do not reset your pharmacy. The installer automatically selects its modern/legacy runtime. Windows publisher signing is omitted, so Windows policies may block the installer.
+
+Version 0.16.0 and older use the earlier update address. Install 0.16.1 once manually to connect to this repository. Subsequent versions are checked daily while Roshifta is running and through Settings → App updates. Download/install requires the owner's action; installation backs up, closes, installs and reopens the app. No mandatory deadline is enabled.
+
+The update manifest is RSA/SHA-256 signed and the app verifies the installer hash/size. The private signing key is never included in this repository or the application. Release publication checks the signature and exact installer bytes before making a release public. The signed `update.json` asset is available at the stable latest-release URL. Public releases are used for feed routing; the software itself is still a preview.
+
+Firebase mobile dashboard: https://roshifta-owner-27c6e4.web.app . Create/verify your own cloud email from owner Settings, connect the pharmacy and scan its QR. The phone is read-only. Local pharmacy work stays available offline. Firebase summaries do not synchronize operational stock between independent PCs.
+
+Physical Xprinter calibration and the affected Windows 7 PC still require hardware testing. Premium catalogue providers are not activated.

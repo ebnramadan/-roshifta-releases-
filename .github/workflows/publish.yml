@@ -1,0 +1,48 @@
+name: Publish verified Windows release
+on:
+  push:
+    branches: [release-staging]
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate signed metadata and release bytes
+        run: |
+          python3 - <<'PY'
+          import base64,hashlib,json,os,re,zipfile
+          from pathlib import Path
+          envelope=json.loads(Path('update.json').read_text());p=envelope['payload'];v=p['version']
+          assert re.fullmatch(r'\d{1,4}\.\d{1,4}\.\d{1,4}',v)
+          assert p['schema']==1 and p.get('mandatory',False) is False
+          expected='https://github.com/'+os.environ['GITHUB_REPOSITORY']+'/releases/download/desktop-v'+v+'/RoshiftaSetup.exe'
+          assert p['url']==expected
+          exe=Path('RoshiftaSetup.exe').read_bytes()
+          assert len(exe)==p['size'] and len(exe)<=100*1024*1024 and exe[:2]==b'MZ'
+          assert hashlib.sha256(exe).hexdigest()==p['sha256']
+          zname='Roshifta-'+v+'-Windows.zip'
+          with zipfile.ZipFile(zname) as z:
+              assert z.testzip() is None
+              assert set(z.namelist())=={'RoshiftaSetup.exe','RoshiftaSetup.json','Start-here.txt','Owner-setup-left.txt','Release-notes.md'}
+              assert hashlib.sha256(z.read('RoshiftaSetup.exe')).hexdigest()==p['sha256']
+          Path('manifest-canonical.json').write_bytes(json.dumps(p,sort_keys=True,separators=(',',':'),ensure_ascii=True).encode('ascii'))
+          Path('manifest.sig').write_bytes(base64.b64decode(envelope['signature'],validate=True))
+          Path('SHA256SUMS.txt').write_text('\n'.join(hashlib.sha256(Path(n).read_bytes()).hexdigest()+'  '+n for n in ['RoshiftaSetup.exe',zname,'update.json'])+'\n')
+          with open(os.environ['GITHUB_ENV'],'a') as f:f.write('RELEASE_VERSION='+v+'\n')
+          PY
+          openssl dgst -sha256 -verify update-public-key.pem -signature manifest.sig manifest-canonical.json
+      - name: Upload binaries, then publish the update feed
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          tag="desktop-v${RELEASE_VERSION}"
+          if gh release view "$tag" --json isDraft >/tmp/release-state.json 2>/dev/null; then
+            python3 -c 'import json; assert json.load(open("/tmp/release-state.json"))["isDraft"], "A published release is immutable"'
+          else
+            gh release create "$tag" --target main --draft --title "Roshifta ${RELEASE_VERSION} preview" --notes-file RELEASE-NOTES.md
+          fi
+          gh release upload "$tag" RoshiftaSetup.exe "Roshifta-${RELEASE_VERSION}-Windows.zip" SHA256SUMS.txt --clobber
+          gh release upload "$tag" update.json --clobber
+          gh release edit "$tag" --draft=false --latest
