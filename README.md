@@ -4,7 +4,7 @@ This public repository contains Windows installers, ZIPs, checksums and signed u
 
 [Latest Windows installer](https://github.com/ebnramadan/-roshifta-releases-/releases/latest/download/RoshiftaSetup.exe) · [All releases](https://github.com/ebnramadan/-roshifta-releases-/releases)
 
-Current preview: **0.27.0** — native 37 × 25 mm paired thermal labels and pharmacy barcodes, cash payment discounts, header Refresh/navigation and one-click full sales-receipt returns. Test one then four physical labels and scan them; hardware alignment is not certified by the software checks.
+Current preview: **0.27.1** — continuous native purchase-label pages, larger bold expiry/Product ID captions and optional saved pharmacy mobile on labels. Keep the paper calibration that printed successfully; test a mixed batch on the actual printer. This update is GitHub-only, and existing Drive downloads are unchanged.
 
 Back up in Settings, save your work and Exit Roshifta before a manual installation. Install over the existing copy; do not reset your pharmacy. The installer automatically selects its modern/legacy runtime. Windows publisher signing is omitted, so Windows policies may block the installer.
 
