@@ -4,9 +4,9 @@ This public repository contains Windows installers, ZIPs, checksums and signed u
 
 [Latest Windows installer](https://github.com/ebnramadan/-roshifta-releases-/releases/latest/download/RoshiftaSetup.exe) · [All releases](https://github.com/ebnramadan/-roshifta-releases-/releases)
 
-Current preview: **0.29.0** — Dashboard / Pharmacy network modes, all connected pharmacies, one group per pharmacy, guarded removal/disconnection and Branch activity. Existing stock, receipts, history and printed IDs are retained. [Release notes and ZIP](https://github.com/ebnramadan/-roshifta-releases-/releases/tag/desktop-v0.29.0). GitHub only; Drive unchanged.
+Current preview: **0.29.1** — Reduced Firebase notification and background transfer reads. Refresh the Firebase owner app and update pharmacy PCs to receive both fixes. Existing stock, receipts, history and printed IDs are retained. [Release notes and ZIP](https://github.com/ebnramadan/-roshifta-releases-/releases/tag/desktop-v0.29.1). GitHub only; Drive unchanged.
 
-Update all participating PCs before using membership controls. Initial catalogue seed and local matching remain PC workflows. Firebase screens and security rules are live; billing remains disabled.
+The phone fix is deployed. Windows installer and Firebase checks passed; signed updater metadata and checksums are published. Billing remains disabled.
 
 Back up in Settings, save your work and Exit Roshifta before a manual installation. Install over the existing copy; do not reset your pharmacy. The installer automatically selects its modern/legacy runtime. Windows publisher signing is omitted, so Windows policies may block the installer.
 
