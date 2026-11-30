@@ -4,7 +4,7 @@ This public repository contains Windows installers, ZIPs, checksums and signed u
 
 [Latest Windows installer](https://github.com/ebnramadan/-roshifta-releases-/releases/latest/download/RoshiftaSetup.exe) · [All releases](https://github.com/ebnramadan/-roshifta-releases-/releases)
 
-Current preview: **0.27.1** — continuous native purchase-label pages, larger bold expiry/Product ID captions and optional saved pharmacy mobile on labels. Keep the paper calibration that printed successfully; test a mixed batch on the actual printer. This update is GitHub-only, and existing Drive downloads are unchanged.
+Current preview: **0.27.2** — print images/fonts/layout are prepared before opening the printer dialog, with optional label review in Settings → Barcode defaults (enabled by default). Turning review off prints with saved settings. Existing calibration and scannable label content are retained. GitHub-only; existing Drive downloads are unchanged.
 
 Back up in Settings, save your work and Exit Roshifta before a manual installation. Install over the existing copy; do not reset your pharmacy. The installer automatically selects its modern/legacy runtime. Windows publisher signing is omitted, so Windows policies may block the installer.
 
