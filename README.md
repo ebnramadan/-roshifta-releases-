@@ -4,9 +4,9 @@ This public repository contains Windows installers, ZIPs, checksums and signed u
 
 [Latest Windows installer](https://github.com/ebnramadan/-roshifta-releases-/releases/latest/download/RoshiftaSetup.exe) · [All releases](https://github.com/ebnramadan/-roshifta-releases-/releases)
 
-Current preview: **0.28.0** — resumable master catalogue review and verified source sharing; optional direct Windows label printing (off initially), purchase printability indicators and phone layout improvements. Existing IDs, stock and history are retained. [Release notes and ZIP](https://github.com/ebnramadan/-roshifta-releases-/releases/tag/desktop-v0.28.0). GitHub only; Drive downloads are unchanged.
+Current preview: **0.29.0** — Dashboard / Pharmacy network modes, all connected pharmacies, one group per pharmacy, guarded removal/disconnection and Branch activity. Existing stock, receipts, history and printed IDs are retained. [Release notes and ZIP](https://github.com/ebnramadan/-roshifta-releases-/releases/tag/desktop-v0.29.0). GitHub only; Drive unchanged.
 
-For direct printing: Settings → Barcode defaults → Choose Windows printer, enable direct printing and Save, then test one label. The existing browser print path remains the default. Advanced group membership/removal and other unreviewed policies remain pending.
+Update all participating PCs before using membership controls. Initial catalogue seed and local matching remain PC workflows. Firebase screens and security rules are live; billing remains disabled.
 
 Back up in Settings, save your work and Exit Roshifta before a manual installation. Install over the existing copy; do not reset your pharmacy. The installer automatically selects its modern/legacy runtime. Windows publisher signing is omitted, so Windows policies may block the installer.
 
