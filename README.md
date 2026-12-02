@@ -1,5 +1,7 @@
 # Roshifta downloads
 
+**Firebase reset — 2 December 2026:** At the owner’s request, Google confirmed deletion is scheduled for the entire old Firebase project `roshifta-owner-27c6e4`, including logins, data, Hosting and the address directory. Cloud/permanent-link setup below is historical. No replacement project has been created. Local pharmacy data and direct PC-hosted analytics remain; the proposed common branch-sharing server is not yet implemented.
+
 This public repository contains Windows installers, ZIPs, checksums and signed update metadata. Application source and pharmacy records are not published here.
 
 [Latest Windows installer](https://github.com/ebnramadan/-roshifta-releases-/releases/latest/download/RoshiftaSetup.exe) · [All releases](https://github.com/ebnramadan/-roshifta-releases-/releases)
