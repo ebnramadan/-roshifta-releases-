@@ -1,6 +1,8 @@
 # Roshifta downloads
 
-Current preview: **0.34.1** — Local seeding navigation, stable health refresh and the server embedded in its permanent account page. [Windows installer](https://github.com/ebnramadan/-roshifta-releases-/releases/latest/download/RoshiftaSetup.exe) · [Release notes and ZIP](https://github.com/ebnramadan/-roshifta-releases-/releases/tag/desktop-v0.34.1).
+Current preview: **0.35.0** — One Pharmacy network workspace, visible matching-link repair, editable network name and guarded network deletion. [Windows installer](https://github.com/ebnramadan/-roshifta-releases-/releases/latest/download/RoshiftaSetup.exe) · [Release notes and ZIP](https://github.com/ebnramadan/-roshifta-releases-/releases/tag/desktop-v0.35.0).
+
+For the retired-link message, update all PCs and use Connection setup → Repair network connection. Your local stock and receipts remain. Open Pharmacies to manage the single network directly. Network settings lets you change its name or delete it after finishing pending transfers and seeding. Deletion clears the central network, retaining local records, server pairings and analytics; a replacement requires a fresh seed and matching.
 
 Open Settings → Connections. **Server** is available on Windows 7 SP1 and newer; **Tailscale is Coming soon**, recommended for Windows 10/11. The future group-wide transport switch retains the same server, shared product IDs and database; Tailscale still requires a host PC.
 
@@ -12,7 +14,7 @@ Plink opens an outbound SSH tunnel through localhost.run, without router port fo
 
 The entire old Firebase project was deleted at the owner's request. Old cloud users, configuration and branch services are retired. Create a fresh Server account. If setup reports an old network relationship, explicitly reset that retired link and create or join the server group. Local stock, receipts and product identities are retained. **Do not re-import existing stock.** Seed the master once, then use resumable matching for joining pharmacies.
 
-Windows installer and server/browser workflows passed. The released 0.34.0 updater downloaded and verified signed 0.34.1. Real Windows 7 hardware, multi-PC/offline and relay-change pilots remain required. GitHub only; existing Drive files are unchanged.
+Windows installer and server/browser workflows passed. The released 0.34.1 updater downloaded and verified signed 0.35.0. Real Windows 7 hardware, multi-PC/offline and relay-change pilots remain required. GitHub only; existing Drive files are unchanged.
 
 Back up, save your work and Exit Roshifta before manual installation. Install over the existing copy; do not reset the pharmacy. The installer selects its modern/legacy runtime. Publisher signing is omitted by owner choice, so Windows policies may block installation.
 
