@@ -4,9 +4,11 @@ This public repository contains Windows installers, ZIPs, checksums and signed u
 
 [Latest Windows installer](https://github.com/ebnramadan/-roshifta-releases-/releases/latest/download/RoshiftaSetup.exe) · [All releases](https://github.com/ebnramadan/-roshifta-releases-/releases)
 
-Current preview: **0.30.0** — Archived carts with recovery and pending-sale protection, three barcode scan modes, one branch group per account, legacy membership repair and a persistent PC master catalogue cache. [Release notes and ZIP](https://github.com/ebnramadan/-roshifta-releases-/releases/tag/desktop-v0.30.0). GitHub only; Drive unchanged.
+Current preview: **0.32.0** — Working PC-hosted analytics server with real pairing, report uploads, owner login and an automatically generated temporary HTTPS link. [Release notes and ZIP](https://github.com/ebnramadan/-roshifta-releases-/releases/tag/desktop-v0.32.0). GitHub only; Drive unchanged.
 
-Choose the scan behavior in Settings → Barcode scanning. Saved carts are under Sales receipts → Archived and do not reserve stock or count as sales. Update pharmacy PCs and refresh the owner app. Existing stock, shifts and confirmed receipts are retained.
+Open Settings → Roshifta Server → Set up server. Set a server password, start the host and connect this pharmacy. Open the generated HTTPS address on your phone. Remote pharmacies connect using that address and a five-minute pairing code. Reports upload every 30 minutes while Roshifta runs; Upload analytics now sends immediately. The server continues when checkout closes and starts at Windows sign-in.
+
+The free relay address can change after reconnecting or restarting. This MVP shares analytics only; existing Firebase branch catalogue/price/transfer features remain separate. Existing records are retained. Windows 7 compatibility runtime is included, but physical Windows 7 testing remains required.
 
 Back up in Settings, save your work and Exit Roshifta before a manual installation. Install over the existing copy; do not reset your pharmacy. The installer automatically selects its modern/legacy runtime. Windows publisher signing is omitted, so Windows policies may block the installer.
 
