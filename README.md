@@ -1,6 +1,8 @@
 # Roshifta downloads
 
-Current preview: **0.35.0** — One Pharmacy network workspace, visible matching-link repair, editable network name and guarded network deletion. [Windows installer](https://github.com/ebnramadan/-roshifta-releases-/releases/latest/download/RoshiftaSetup.exe) · [Release notes and ZIP](https://github.com/ebnramadan/-roshifta-releases-/releases/tag/desktop-v0.35.0).
+Current preview: **0.36.0** — Create Master Product List with live progress, compact entry-header icons, iOS Home Screen metadata and loading feedback. [Windows installer](https://github.com/ebnramadan/-roshifta-releases-/releases/latest/download/RoshiftaSetup.exe) · [Release notes and ZIP](https://github.com/ebnramadan/-roshifta-releases-/releases/tag/desktop-v0.36.0).
+
+Existing Master Product List creation jobs resume. Creation shows counts, progress, last update, an approximate remaining-time estimate when available and explicit completion. Matching starts after the initial list finishes. Use the saved permanent link in Safari, then Share → Add to Home Screen; sign-in may be required in standalone mode. The outer header uses compact refresh/account icons and retains language selection in the embedded app.
 
 For the retired-link message, update all PCs and use Connection setup → Repair network connection. Your local stock and receipts remain. Open Pharmacies to manage the single network directly. Network settings lets you change its name or delete it after finishing pending transfers and seeding. Deletion clears the central network, retaining local records, server pairings and analytics; a replacement requires a fresh seed and matching.
 
@@ -14,7 +16,7 @@ Plink opens an outbound SSH tunnel through localhost.run, without router port fo
 
 The entire old Firebase project was deleted at the owner's request. Old cloud users, configuration and branch services are retired. Create a fresh Server account. If setup reports an old network relationship, explicitly reset that retired link and create or join the server group. Local stock, receipts and product identities are retained. **Do not re-import existing stock.** Seed the master once, then use resumable matching for joining pharmacies.
 
-Windows installer and server/browser workflows passed. The released 0.34.1 updater downloaded and verified signed 0.35.0. Real Windows 7 hardware, multi-PC/offline and relay-change pilots remain required. GitHub only; existing Drive files are unchanged.
+Windows installer and server/browser workflows passed. The released 0.35.0 updater downloaded and verified signed 0.36.0. Real Windows 7 hardware, multi-PC/offline and relay-change pilots remain required. GitHub only; existing Drive files are unchanged.
 
 Back up, save your work and Exit Roshifta before manual installation. Install over the existing copy; do not reset the pharmacy. The installer selects its modern/legacy runtime. Publisher signing is omitted by owner choice, so Windows policies may block installation.
 
