@@ -4,7 +4,7 @@ This public repository contains Windows installers, ZIPs, checksums and signed u
 
 [Latest Windows installer](https://github.com/ebnramadan/-roshifta-releases-/releases/latest/download/RoshiftaSetup.exe) · [All releases](https://github.com/ebnramadan/-roshifta-releases-/releases)
 
-Current preview: **0.32.2** — Compressed analytics responses and a 60-second private-server request budget address slow dashboard transfers. A synthetic 6,000-product response decreased from about 3 MB to 146 KB with all fields preserved. [Release notes and ZIP](https://github.com/ebnramadan/-roshifta-releases-/releases/tag/desktop-v0.32.2). Plink/localhost.run and older Safari compatibility retained. GitHub only; Drive unchanged.
+Current preview: **0.32.3** — Compressed analytics responses and a 60-second private-server request budget address slow dashboard transfers. A synthetic 6,000-product response decreased from about 3 MB to 146 KB with all fields preserved. [Release notes and ZIP](https://github.com/ebnramadan/-roshifta-releases-/releases/tag/desktop-v0.32.3). Plink/localhost.run and older Safari compatibility retained. GitHub only; Drive unchanged.
 
 Update the host PC, copy its current HTTPS link from Settings → Roshifta Server and reopen it in Safari. Existing server password, pairing and records remain. The affected pharmacy network/device still needs a retest.
 
@@ -21,3 +21,5 @@ The update manifest is RSA/SHA-256 signed and the app verifies the installer has
 Firebase mobile dashboard: https://roshifta-owner-27c6e4.web.app . Create/verify your own cloud email from owner Settings, connect the pharmacy and scan its QR. Local pharmacy work stays available offline. Independent installations stay separate unless the owner explicitly joins a shared branch group. Joined groups share product definitions/prices and support expiry-specific transfers and owner mobile price decisions; stock remains branch-specific. Phone notifications are in-app, not background OS push.
 
 Physical Xprinter calibration and the affected Windows 7 PC still require hardware testing. Premium catalogue providers are not activated.
+
+Version 0.32.3 fixes replacing the server owner password and hiding the empty sign-in error box. A new password invalidates owner phone sessions while retaining pharmacy pairings. Server setup shows the last report request stage and timing. The ongoing Safari timeout remains under investigation; share that status if it recurs. Windows tests load a 6,000-product fictional report through Plink.
