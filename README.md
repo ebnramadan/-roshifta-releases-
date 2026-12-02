@@ -1,6 +1,6 @@
 # Roshifta downloads
 
-**Firebase reset — 2 December 2026:** At the owner’s request, Google confirmed deletion is scheduled for the entire old Firebase project `roshifta-owner-27c6e4`, including logins, data, Hosting and the address directory. Cloud/permanent-link setup below is historical. A separate clean directory-only project `roshifta-connect-fdd7cd` has since been provisioned, with billing disabled. Its Authentication initialization and the new desktop connection setup are still pending; it does not host the old dashboard or branch data. Local pharmacy data and direct PC-hosted analytics remain; the proposed common branch-sharing server is not yet implemented.
+**Firebase reset — 2 December 2026:** At the owner’s request, Google confirmed deletion is scheduled for the entire old Firebase project `roshifta-owner-27c6e4`, including logins, data, Hosting and the address directory. Cloud/permanent-link setup below is historical. A separate clean directory-only project `roshifta-connect-fdd7cd` has since been provisioned, with billing disabled. Its Authentication, address database and minimal Hosting are ready; the new desktop connection setup remains pending, and it does not host the old dashboard or branch data. Local pharmacy data and direct PC-hosted analytics remain; the proposed common branch-sharing server is not yet implemented.
 
 This public repository contains Windows installers, ZIPs, checksums and signed update metadata. Application source and pharmacy records are not published here.
 
