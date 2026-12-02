@@ -4,7 +4,7 @@ This public repository contains Windows installers, ZIPs, checksums and signed u
 
 [Latest Windows installer](https://github.com/ebnramadan/-roshifta-releases-/releases/latest/download/RoshiftaSetup.exe) · [All releases](https://github.com/ebnramadan/-roshifta-releases-/releases)
 
-Current preview: **0.32.4** — Private-server dashboards load compact summaries first. Stock loads 50 items per page; name, barcode and product-ID searches cover the full inventory on the PC. Full stock value and alert totals are preserved. [Release notes and ZIP](https://github.com/ebnramadan/-roshifta-releases-/releases/tag/desktop-v0.32.4). Real Windows Plink tests load the 6,000-product overview in about 1.4 seconds; affected Safari retest remains pending. GitHub only; Drive unchanged.
+Current preview: **0.33.0** — Owner-private Firebase address directory for the existing Plink analytics server. Cached healthy endpoints need no directory read; changed URLs are resolved after failure and checked against the saved Server ID. Reports still travel through the relay. [Release notes and ZIP](https://github.com/ebnramadan/-roshifta-releases-/releases/tag/desktop-v0.33.0). Windows and demo Firebase/phone tests passed; installed 0.32.4 updater verified signed 0.33.0. GitHub only; Drive unchanged.
 
 Update the host PC, copy its current HTTPS link from Settings → Roshifta Server and reopen it in Safari. Existing settings, pairing and records remain. Entering and confirming a new server password replaces it and signs out phones; leaving the fields blank keeps it. If loading times out, share the Last dashboard request status on the PC.
 
@@ -23,3 +23,5 @@ Firebase mobile dashboard: https://roshifta-owner-27c6e4.web.app . Create/verify
 Physical Xprinter calibration and the affected Windows 7 PC still require hardware testing. Premium catalogue providers are not activated.
 
 Version 0.32.3 fixes replacing the server owner password and hiding the empty sign-in error box. A new password invalidates owner phone sessions while retaining pharmacy pairings. Server setup shows the last report request stage and timing. The ongoing Safari timeout remains under investigation; share that status if it recurs. Windows tests load a 6,000-product fictional report through Plink.
+
+For permanent entry: update the PCs, connect the same Firebase owner account, open Settings → Roshifta Server and enable Firebase address discovery. Save its Permanent entry link and reopen that link after URL changes. A new hostname may require server sign-in again. Direct mode stays independent of directory lookup. Tailscale hosting/gateway activation is documented but not automated; the Windows 7 path remains Plink. Firebase Hosting/rules are deployed with billing disabled. Real phone/remote-PC URL-change testing is still required.
