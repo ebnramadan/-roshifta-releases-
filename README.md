@@ -4,9 +4,9 @@ This public repository contains Windows installers, ZIPs, checksums and signed u
 
 [Latest Windows installer](https://github.com/ebnramadan/-roshifta-releases-/releases/latest/download/RoshiftaSetup.exe) · [All releases](https://github.com/ebnramadan/-roshifta-releases-/releases)
 
-Current preview: **0.32.3** — Compressed analytics responses and a 60-second private-server request budget address slow dashboard transfers. A synthetic 6,000-product response decreased from about 3 MB to 146 KB with all fields preserved. [Release notes and ZIP](https://github.com/ebnramadan/-roshifta-releases-/releases/tag/desktop-v0.32.3). Plink/localhost.run and older Safari compatibility retained. GitHub only; Drive unchanged.
+Current preview: **0.32.3** — Fixes saving a changed analytics server password and the empty red sign-in box. Adds last dashboard request status on the server PC. [Release notes and ZIP](https://github.com/ebnramadan/-roshifta-releases-/releases/tag/desktop-v0.32.3). Plink/localhost.run, compression, the 60-second budget and older Safari compatibility are retained. The affected pharmacy Safari timeout remains under investigation. GitHub only; Drive unchanged.
 
-Update the host PC, copy its current HTTPS link from Settings → Roshifta Server and reopen it in Safari. Existing server password, pairing and records remain. The affected pharmacy network/device still needs a retest.
+Update the host PC, copy its current HTTPS link from Settings → Roshifta Server and reopen it in Safari. Existing settings, pairing and records remain. Entering and confirming a new server password replaces it and signs out phones; leaving the fields blank keeps it. If loading times out, share the Last dashboard request status on the PC.
 
 Open Settings → Roshifta Server → Set up server. Set a server password, start the host and connect this pharmacy. Open the generated HTTPS address on your phone. Remote pharmacies connect using that address and a five-minute pairing code. Reports upload every 30 minutes while Roshifta runs; Upload analytics now sends immediately. The server continues when checkout closes and starts at Windows sign-in.
 
