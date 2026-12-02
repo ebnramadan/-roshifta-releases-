@@ -4,9 +4,9 @@ This public repository contains Windows installers, ZIPs, checksums and signed u
 
 [Latest Windows installer](https://github.com/ebnramadan/-roshifta-releases-/releases/latest/download/RoshiftaSetup.exe) · [All releases](https://github.com/ebnramadan/-roshifta-releases-/releases)
 
-Current preview: **0.32.1** — Older Safari dashboard compatibility and clearer HTTPS connection errors. [Release notes and ZIP](https://github.com/ebnramadan/-roshifta-releases-/releases/tag/desktop-v0.32.1). Plink/localhost.run retained. GitHub only; Drive unchanged.
+Current preview: **0.32.2** — Compressed analytics responses and a 60-second private-server request budget address slow dashboard transfers. A synthetic 6,000-product response decreased from about 3 MB to 146 KB with all fields preserved. [Release notes and ZIP](https://github.com/ebnramadan/-roshifta-releases-/releases/tag/desktop-v0.32.2). Plink/localhost.run and older Safari compatibility retained. GitHub only; Drive unchanged.
 
-Update the host PC, copy its current HTTPS link from Settings → Roshifta Server and reopen it in Safari. Existing server password, pairing and records are retained. The regression check disables AbortSignal.timeout and verifies analytics loading, error recovery and compatible timeout cancellation; the affected iPad still needs a device test.
+Update the host PC, copy its current HTTPS link from Settings → Roshifta Server and reopen it in Safari. Existing server password, pairing and records remain. The affected pharmacy network/device still needs a retest.
 
 Open Settings → Roshifta Server → Set up server. Set a server password, start the host and connect this pharmacy. Open the generated HTTPS address on your phone. Remote pharmacies connect using that address and a five-minute pairing code. Reports upload every 30 minutes while Roshifta runs; Upload analytics now sends immediately. The server continues when checkout closes and starts at Windows sign-in.
 
