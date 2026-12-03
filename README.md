@@ -1,15 +1,15 @@
 # Roshifta for Windows
 
-[Download the latest installer](https://github.com/ebnramadan/-roshifta-releases-/releases/latest/download/RoshiftaSetup.exe) · [Version 0.37.2 and ZIP](https://github.com/ebnramadan/-roshifta-releases-/releases/tag/desktop-v0.37.2)
+[Download the full installer](https://github.com/ebnramadan/-roshifta-releases-/releases/latest/download/RoshiftaSetup.exe) · [Version 0.38.0 and ZIP](https://github.com/ebnramadan/-roshifta-releases-/releases/tag/desktop-v0.38.0)
 
-Existing users: **Settings → App updates → Check for updates**.
+Existing users: **Settings → App updates → Check for updates**. This is a full installer for existing or fresh installations. Save unfinished work before installing.
 
-0.37.2 adds a compact eye-icon Review cart button beside Confirm sale. Review every item, quantity, unit, price, expiry, discount and total. Edit returns to a quantity; Continue returns to checkout. The existing Confirm sale action remains the final submission step.
+0.38.0 offers Public HTTPS or Private Tailscale during network setup. Both connect to the same central database. Existing configurations are recognized, and changing connection method requires all connected pharmacies to be open and updated, verified backups on every PC, new-route checks and a one-minute countdown. The old route remains until everyone verifies completion. Product identities, local stock, mappings and pending work are retained.
 
-Stocktaking reads and saves locally. Opening a count no longer rewrites the database or checks backups. Where 1 box equals 1 unit, one audited quantity prevents duplicate entry. Audited quantities set final stock, not an increment. Existing inventory, sessions, identities, audit records and backups are retained.
+**Show QR code** opens a closable popup for the permanent Firebase entry or private Tailscale dashboard link. Codes are generated locally. Connect Tailscale on the phone before using the private link; the Firebase entry does not redirect to it.
 
-Colourful content, optional named/one-off stocktaking, Server recovery and the permanent entry remain available. Actual older-PC performance, Windows 7 and physical workflows remain owner pilot checks. Tailscale is Coming soon.
+Direct Tailscale on Windows requires Windows 10 or later, an installed/signed-in client and appropriate network/HTTPS permissions. Windows 7/8 uses Public HTTPS. Moving the physical database host is a separate migration. Actual multi-PC Tailscale, phone/VPN/camera and legacy hardware acceptance remain owner-device checks.
 
-The ZIP contains the installer, build metadata, Start-here.txt, Owner-setup-left.txt and release notes. SHA256SUMS.txt and signed update.json are attached. The installer is an unsigned Windows preview; signed update verification is separate from Windows publisher signing.
+The ZIP contains the full EXE, build metadata, Start-here.txt, Owner-setup-left.txt and release notes. SHA256SUMS.txt and signed update.json are attached. The released 0.37.2 updater was verified downloading and authenticating this release. Windows publisher signing remains unchanged; the installer is an unsigned preview.
 
-This repository distributes releases only. Source and validation history are maintained in the private source repository. GitHub only; existing Drive archives unchanged.
+This repository distributes releases only. Source and validation history are in the private source repository. A full EXE and ZIP are also retained in the owner's versioned Drive archive.
