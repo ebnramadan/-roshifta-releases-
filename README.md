@@ -1,17 +1,22 @@
-# Roshifta for Windows
+# Roshifta for Windows — 0.42.0 preview
 
-[Download the full installer](https://github.com/ebnramadan/-roshifta-releases-/releases/latest/download/RoshiftaSetup.exe) · [Version 0.39.0 and ZIP](https://github.com/ebnramadan/-roshifta-releases-/releases/tag/desktop-v0.39.0)
+Existing users: **Settings → App updates → Check for updates**. Save unfinished work before installing.
 
-Existing users: **Settings → App updates → Check for updates**. This is a full installer for existing or fresh installations. Save unfinished work before installing.
+[Latest release](https://github.com/ebnramadan/-roshifta-releases-/releases/latest) · [Update installer](https://github.com/ebnramadan/-roshifta-releases-/releases/latest/download/RoshiftaSetup.exe) · [Versioned release and ZIP](https://github.com/ebnramadan/-roshifta-releases-/releases/tag/desktop-v0.42.0)
 
-0.39.0 adds Confirm sale / Back to edit in cart review, Clear cart, configurable archived-receipt shortcuts, stocktaking history, rolling verified backups, medication-request and expiry filters, App health, supplier purchase returns and a current-pharmacy-only main Dashboard. Purchase returns create supplier credit and remove eligible batch stock; cash settlement is not automatic. Other-pharmacy dashboards remain under Pharmacies.
+This update adds:
 
-Network setup offers Public HTTPS or Private Tailscale during network setup. Both connect to the same central database. Existing configurations are recognized, and changing connection method requires all connected pharmacies to be open and updated, verified backups on every PC, new-route checks and a one-minute countdown. The old route remains until everyone verifies completion. Product identities, local stock, mappings and pending work are retained.
+- Customer wallet credit, unpaid debt, deposits/payments and transaction history.
+- Insurance companies, Local/Imported discounts, customer contribution defaults/overrides, accounts and settlement payments.
+- Insurance checkout: customer contribution uses normal selling price; company discount applies only to the insurer's remaining share. Manual discounts and loyalty redemption are disabled for insured sales.
+- Receipt snapshots, exact partial/full reversals and a bilingual Insurance glossary. Customer returns reduce debt first, then credit wallet; insurer money is not refunded to the customer.
 
-**Show QR code** opens a closable popup for the permanent Firebase entry or private Tailscale dashboard link. Codes are generated locally. Connect Tailscale on the phone before using the private link; the Firebase entry does not redirect to it.
+Accounts are separate at each pharmacy. Existing medicines stay Unknown until explicitly classified Local/Imported for covered insurance sales. Existing records and loyalty points are retained.
 
-Direct Tailscale on Windows requires Windows 10 or later, an installed/signed-in client and appropriate network/HTTPS permissions. Windows 7/8 uses Public HTTPS. Moving the physical database host is a separate migration. Actual multi-PC Tailscale, phone/VPN/camera and legacy hardware acceptance remain owner-device checks.
+[Insurance instructions, offline HTML](https://github.com/ebnramadan/-roshifta-releases-/releases/download/desktop-v0.42.0/Insurance-and-customer-accounts.html) · [Instructions, Markdown](https://github.com/ebnramadan/-roshifta-releases-/releases/download/desktop-v0.42.0/Insurance-and-customer-accounts.md) · [General guide PDF — 0.41 baseline](https://github.com/ebnramadan/-roshifta-releases-/releases/download/desktop-v0.42.0/Roshifta-User-Guide.pdf) · [General guide offline HTML — 0.41 baseline](https://github.com/ebnramadan/-roshifta-releases-/releases/download/desktop-v0.42.0/Roshifta-User-Guide.html)
 
-The ZIP contains the full EXE, build metadata, Start-here.txt, Owner-setup-left.txt and release notes. SHA256SUMS.txt and signed update.json are attached. The released 0.38.0 updater was verified downloading and authenticating 0.39.0. Windows publisher signing remains unchanged; the installer is an unsigned preview.
+One Pharmacy Network has a host and joined guest pharmacies. Public HTTPS and Private Tailscale are connection methods for the same host database. Changing methods does not recreate product identities. Tailscale on Windows requires Windows 10 or later; Public HTTPS supports the packaged legacy Windows route. Physical legacy Windows and printer/device acceptance remain owner checks.
 
-This repository distributes releases only. Source and validation history are in the private source repository. Version 0.39.0 is a GitHub/in-app update. Previous Drive archives are unchanged.
+The updater uses a signed manifest and verified installer checksum. Windows publisher signing remains unchanged; the installer is an unsigned preview. The ZIP contains the EXE, build metadata, Start-here.txt, Owner-setup-left.txt and release notes. Guide exports are separate release assets. Drive archives and Firebase Hosting/rules are unchanged.
+
+Test on a clean PC. Updating Roshifta does not remove file-infecting malware. This repository distributes releases only; source and detailed validation history are in the private source repository.
