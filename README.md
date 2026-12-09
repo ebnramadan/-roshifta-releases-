@@ -1,22 +1,11 @@
-# Roshifta for Windows — 0.42.0 preview
+# Roshifta for Windows — 0.42.1 preview
 
 Existing users: **Settings → App updates → Check for updates**. Save unfinished work before installing.
 
-[Latest release](https://github.com/ebnramadan/-roshifta-releases-/releases/latest) · [Update installer](https://github.com/ebnramadan/-roshifta-releases-/releases/latest/download/RoshiftaSetup.exe) · [Versioned release and ZIP](https://github.com/ebnramadan/-roshifta-releases-/releases/tag/desktop-v0.42.0)
+[Latest release](https://github.com/ebnramadan/-roshifta-releases-/releases/latest) · [Versioned release and ZIP](https://github.com/ebnramadan/-roshifta-releases-/releases/tag/desktop-v0.42.1)
 
-This update adds:
+This audit update fixes misleading failed-save responses after an automatic backup failure, revokes older local sessions after password changes, and preserves each user's recoverable cart when a session expires. Complete customer/insurance histories load in pages; older receipts reopen after returns; large inventories use less startup data and faster medicine lookup. Tunnel-client verification now distinguishes missing from changed files.
 
-- Customer wallet credit, unpaid debt, deposits/payments and transaction history.
-- Insurance companies, Local/Imported discounts, customer contribution defaults/overrides, accounts and settlement payments.
-- Insurance checkout: customer contribution uses normal selling price; company discount applies only to the insurer's remaining share. Manual discounts and loyalty redemption are disabled for insured sales.
-- Receipt snapshots, exact partial/full reversals and a bilingual Insurance glossary. Customer returns reduce debt first, then credit wallet; insurer money is not refunded to the customer.
+[Audit findings and verification](https://github.com/ebnramadan/-roshifta-releases-/releases/download/desktop-v0.42.1/Roshifta-audit.md) · [General PDF guide — 0.41 baseline](https://github.com/ebnramadan/-roshifta-releases-/releases/download/desktop-v0.42.1/Roshifta-User-Guide.pdf) · [Offline HTML guide — 0.41 baseline](https://github.com/ebnramadan/-roshifta-releases-/releases/download/desktop-v0.42.1/Roshifta-User-Guide.html) · [Customer/insurance supplement — 0.42](https://github.com/ebnramadan/-roshifta-releases-/releases/download/desktop-v0.42.1/Insurance-and-customer-accounts.html)
 
-Accounts are separate at each pharmacy. Existing medicines stay Unknown until explicitly classified Local/Imported for covered insurance sales. Existing records and loyalty points are retained.
-
-[Insurance instructions, offline HTML](https://github.com/ebnramadan/-roshifta-releases-/releases/download/desktop-v0.42.0/Insurance-and-customer-accounts.html) · [Instructions, Markdown](https://github.com/ebnramadan/-roshifta-releases-/releases/download/desktop-v0.42.0/Insurance-and-customer-accounts.md) · [General guide PDF — 0.41 baseline](https://github.com/ebnramadan/-roshifta-releases-/releases/download/desktop-v0.42.0/Roshifta-User-Guide.pdf) · [General guide offline HTML — 0.41 baseline](https://github.com/ebnramadan/-roshifta-releases-/releases/download/desktop-v0.42.0/Roshifta-User-Guide.html)
-
-One Pharmacy Network has a host and joined guest pharmacies. Public HTTPS and Private Tailscale are connection methods for the same host database. Changing methods does not recreate product identities. Tailscale on Windows requires Windows 10 or later; Public HTTPS supports the packaged legacy Windows route. Physical legacy Windows and printer/device acceptance remain owner checks.
-
-The updater uses a signed manifest and verified installer checksum. Windows publisher signing remains unchanged; the installer is an unsigned preview. The ZIP contains the EXE, build metadata, Start-here.txt, Owner-setup-left.txt and release notes. Guide exports are separate release assets. Drive archives and Firebase Hosting/rules are unchanged.
-
-Test on a clean PC. Updating Roshifta does not remove file-infecting malware. This repository distributes releases only; source and detailed validation history are in the private source repository.
+Existing pharmacy records are retained. Required Windows build/install/updater and browser checks passed using fictional installations. Physical printer, Windows 7 and live relay/VPN acceptance remain device checks. An app update cannot clean an infected PC. No Drive replacement or Firebase Hosting/rules deployment was performed.
