@@ -1,5 +1,9 @@
 # Roshifta for Windows
 
+**روشفتة | لصيدليات مصر**
+
+عشان لما تروّح من الصيدلية، الشغل ما يروّحش معاك.
+
 Current preview: **0.44.9**. [Download](https://github.com/ebnramadan/-roshifta-releases-/releases/tag/desktop-v0.44.9).
 
 Product cards offer one-click Add box / Add unit actions. Removing the final product quantity asks Remove item or Keep item; unit borrowing and whole-box decrease remain distinct.
