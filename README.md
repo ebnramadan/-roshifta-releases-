@@ -2,7 +2,7 @@
 
 **روشفتة | لصيدليات مصر**
 
-عشان لما تروّح من الصيدلية، الشغل ما يروّحش معاك.
+اطمئنان على صيدليتك، من أي مكان.
 
 Current preview: **0.44.9**. [Download](https://github.com/ebnramadan/-roshifta-releases-/releases/tag/desktop-v0.44.9).
 
