@@ -1,5 +1,13 @@
 # Roshifta for Windows
 
+## Latest release — 0.49.0
+
+[Download RoshiftaSetup.exe](https://github.com/ebnramadan/-roshifta-releases-/releases/download/desktop-v0.49.0/RoshiftaSetup.exe) · [Release notes and checksums](https://github.com/ebnramadan/-roshifta-releases-/releases/tag/desktop-v0.49.0)
+
+Published releases are listed under **Releases**, rather than as application source files in this repository. In Roshifta, use Settings to check for updates.
+
+
+
 Current preview **0.46.0**. [Download](https://github.com/ebnramadan/-roshifta-releases-/releases/tag/desktop-v0.46.0).
 
 New purchase can read invoice photos locally with bundled Arabic/English OCR, crop and column controls, reviewed medicine matching, missed rows and inline medicine creation. Confirmed supplier matches/layouts can be remembered or forgotten. Net purchase prices, bonus units and original paper references are preserved. Stock changes only through Save purchase.
