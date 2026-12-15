@@ -1,8 +1,8 @@
 # Roshifta for Windows
 
-## Latest release — 0.49.0
+## Latest release — 0.50.0
 
-[Download RoshiftaSetup.exe](https://github.com/ebnramadan/-roshifta-releases-/releases/download/desktop-v0.49.0/RoshiftaSetup.exe) · [Release notes and checksums](https://github.com/ebnramadan/-roshifta-releases-/releases/tag/desktop-v0.49.0)
+[Download RoshiftaSetup.exe](https://github.com/ebnramadan/-roshifta-releases-/releases/download/desktop-v0.50.0/RoshiftaSetup.exe) · [Release notes and checksums](https://github.com/ebnramadan/-roshifta-releases-/releases/tag/desktop-v0.50.0)
 
 Published releases are listed under **Releases**, rather than as application source files in this repository. In Roshifta, use Settings to check for updates.
 
