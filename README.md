@@ -1,10 +1,16 @@
 # Roshifta for Windows
 
-## Latest release — 0.50.0
+## Latest release — 0.51.0
 
-[Download RoshiftaSetup.exe](https://github.com/ebnramadan/-roshifta-releases-/releases/download/desktop-v0.50.0/RoshiftaSetup.exe) · [Release notes and checksums](https://github.com/ebnramadan/-roshifta-releases-/releases/tag/desktop-v0.50.0)
+[Download RoshiftaSetup.exe](https://github.com/ebnramadan/-roshifta-releases-/releases/download/desktop-v0.51.0/RoshiftaSetup.exe) · [Release notes and checksums](https://github.com/ebnramadan/-roshifta-releases-/releases/tag/desktop-v0.51.0)
 
-Published releases are listed under **Releases**, rather than as application source files in this repository. In Roshifta, use Settings to check for updates.
+Published releases are listed under **Releases**, rather than as application source files in this repository.
+
+**One-time manual upgrade:** 0.50.0 and earlier cannot accept the new updater key automatically. Download the installer above, back up the pharmacy, exit Roshifta completely and install over the existing version under the same Windows account. Do not uninstall, delete records or reset registration. Test on the testing PC before upgrading the live pharmacy. After installation, verify stock, sales, balances and license status. Future updates use the new updater trust.
+
+This release adds guided pharmacy setup/recovery and clearer licensing/admin monitoring. The pharmacy licensing signer is unchanged. Windows validation passed, including an actual 0.50.0 in-place migration preserving records. Physical owner-PC feedback has not been reported. Windows publisher signing remains unavailable. [Validation](https://github.com/ebnramadan/pharamcyapp/actions/runs/49895772992).
+
+[Previous 0.50.0 release](https://github.com/ebnramadan/-roshifta-releases-/releases/tag/desktop-v0.50.0) remains unchanged.
 
 
 
