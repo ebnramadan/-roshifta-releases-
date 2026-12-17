@@ -1,33 +1,22 @@
-# Roshifta 0.52.0 — simpler setup and reviewed PC recovery
+# Roshifta 0.52.1 — clear license status and smoother creation
 
-Arabic is the initial language; the remembered Arabic/English control lives in the top bar across setup. New pharmacy is preselected. Next leads to Google sign-in; the task is retained inside Roshifta. Google only verifies identity in the system browser. Pharmacy selection is an in-app dropdown.
+- Successful new-local-pharmacy creation signs the newly created owner in and opens the pharmacy directly. It uses the existing HttpOnly/SameSite session and password-credential invalidation rules. Failed verification creates no owner session. Existing installations cannot bypass owner authentication; restoring a backup still requires an account from that backup.
+- The everyday license badge shows Free/Annual/Lifetime and Active or a genuine action requirement. It no longer counts down the saved offline allowance. The 24-hour automatic check-in is a background refresh, not a daily usage cutoff. The detailed Account & license page clearly labels the offline-access deadline. Existing offline windows, annual renewal/grace, cap, signatures and daily scheduling remain unchanged.
+- The admin page no longer advertises the authorized account email or displays that account's email. Role/access decisions remain server-enforced; the public frontend no longer contains the allowed administrator email. The normal pharmacy screen no longer links to administrator sign-in. Administrators use their direct portal URL.
+- Backup pharmacy identity is checked before full-state/license processing, with a dedicated `backup_pharmacy_mismatch` validation error: This backup belongs to a different pharmacy. Choose a backup for this pharmacy. No records were changed. This applies to setup and Settings restore. The current owner password is checked in a small preflight before a Settings upload, so an incorrect password is not mistaken for an interrupted upload. Confirmed identity mismatches guarantee no records were changed. Genuine transport failures use restore-specific wording asking the owner to check the result before retrying, rather than claiming a change did or did not commit. Arabic error text is included.
 
-## New pharmacy
+## Why a PC can be linked without records
 
-Welcome → Next → Google verification → pharmacy/owner details and local password → Create pharmacy → Ready/Open. Other preferences retain defaults and can be changed in Settings. Existing configured pharmacies retain their records and normal staff login.
+Roshifta generates a random installation secret in local app data, protected by Windows. The authority records its hash against a pharmacy, and the app verifies a signed device/pharmacy license before saying the computer is linked. This identifies the Roshifta installation, not a hardware serial number. It may have been linked earlier or just linked during recovery; linking does not download stock or sales. Reinstalling normally retains the identity, while deleting it can make the same physical PC appear new.
 
-## Existing pharmacy
+## Validation and release
 
-Welcome/Open existing → Next → Google verification → choose a pharmacy. If another PC is linked (including removed registrations), a dedicated move page explains the consequences and collects a reason. The owner submits a request. The admin independently verifies ownership, reviews the exact destination and confirms the owner email to approve. The original binding stays during the wait and after approval. The same Google owner must explicitly confirm on the reviewed PC within 24 hours; approval cannot be claimed by a different account or destination. Rejected, canceled and expired requests cannot bind. The owner can refresh/cancel while waiting; signing in again resumes through the pharmacy selection if the short session expires.
+28 targeted native tests passed, including newly created-owner authentication, unsuccessful registration/session isolation, backup identity and existing license/update rules. Real browser checks passed for creation directly opening the authenticated owner pharmacy, no public admin link, no countdown at 23 hours, wrong-owner-password preflight, and a wrong-pharmacy backup showing its specific message while preserving records. Worker/D1/desktop integration and admin privacy/access checks passed. Windows run 50136983000 passed at b3987f4f53bd992c24ca6b0040528e2400d51555, including installation, updater handoff and the data-preserving 0.50.0 migration. Matching admin Hosting and API deployment 50136673465 were verified.
 
-After binding, choose Restore a backup or Start with empty records. Backup preview and restore reject another pharmacy's identity. Starting empty requires an explicit acknowledgment in the UI and server-side; it keeps the same pharmacy ID, Google ownership, license settings and protected sales-usage floor. It does not delete records on the old PC. Missing historical metadata from registrations removed before this feature cannot be recreated: admin must independently verify the old owner and review the plan after recovery. Those old IDs can be entered under the missing-registration option.
+No real pharmacy registration or records were changed. No signing-key rotation, billing upgrade or Drive upload. Test on the testing PC before the single live pharmacy; back up before updating. 0.51.0 and later use the normal updater; 0.50.0 and earlier require manual in-place updater trust bootstrap. Existing releases remain immutable.
 
-Google sign-in is separate from the local staff/owner password. Google does not download clinical or sales records. An existing installation cannot be overwritten through first-run endpoints. Never reset a live pharmacy to install an update.
+Installer SHA-256: `f3df23ac88b3f65bf0190d415717ea041c6cc4c192dc02807fffd1d63220c4a4`
 
-## Daily license checks
+Installer size: 25553010 bytes.
 
-Automatic checks are due 24 hours after the last signed successful server check, including across restarts. At 23 hours a reconnect does not send a check; at 24 hours or later the running background worker checks when the network permits, normally within its next minute. Local sales and UI reads do not renew the timestamp. A failed request does not renew access or success time; retries back off from one minute to at most 15 minutes. Explicit Check now, initial binding, record recovery and transfer actions can contact the authority immediately.
-
-The existing 72-hour Free offline allowance, annual expiry/grace, Lifetime allowance, cap and signature verification remain unchanged. Admin changes and online revocation may take up to the daily interval to reach a connected client; old signed offline access may survive until its deadline. Admin monitoring shows last successful daily report, not live presence. A pending move screen polls only while the owner is actively waiting; it is separate from daily licensing.
-
-## Trust and release
-
-Uses the same updater key established by 0.51.0 and the unchanged pharmacy licensing signer/configuration. 0.51.0 clients can use the normal updater; 0.50.0 and earlier need a manual in-place installation to establish new updater trust. Do not uninstall or clear data. No paid service, billing upgrade or Drive deployment.
-
-Windows run 50058524038 passed at source 0545b4fc87d394caccb70e75c7d82497622f5f96, including actual installation, updater handoff and the 0.50.0 in-place migration preserving records and licensing trust. Production API deployment 50057539665 succeeded; matching Hosting pages and rejection of invalid identities were verified. 26 targeted native tests, Worker/D1/desktop delegation and browser workflow checks passed. Physical owner-PC testing has not been reported. Tests use fictional identities, disposable D1 and temporary local records. No real pharmacy registration is removed or rebound for validation.
-
-Installer SHA-256: `ecc4fff49d730aab3bfbc60506228e92ed20901e572ea0975774cff5bccd580f`
-
-Installer size: 25551950 bytes.
-
-[Windows validation](https://github.com/ebnramadan/pharamcyapp/actions/runs/50058524038).
+[Windows validation](https://github.com/ebnramadan/pharamcyapp/actions/runs/50136983000).
