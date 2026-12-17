@@ -1,12 +1,12 @@
 {
   "payload": {
     "schema": 1,
-    "version": "0.53.0",
-    "url": "https://github.com/ebnramadan/-roshifta-releases-/releases/download/desktop-v0.53.0/RoshiftaSetup.exe",
-    "size": 25556781,
-    "sha256": "7c7cc7d7704bc62ca36809afbfeac69c63bb40f1b9c19fddcb13925796b21625",
-    "notes": "Startup updates, optional verified Tailscale setup, automatic sign-in return and clearer bilingual licensing. Back up before updating.",
+    "version": "0.54.0",
+    "url": "https://github.com/ebnramadan/-roshifta-releases-/releases/download/desktop-v0.54.0/RoshiftaSetup.exe",
+    "size": 25559232,
+    "sha256": "5a0ffaa86a6838d58e3df0de708d05451c801cd673003dbe1b2684dd63cfd499",
+    "notes": "Automatic Google resume, header shift controls, grouped Settings, separate receipt printer and safe future required updates. This release is optional. Back up before updating.",
     "mandatory": false
   },
-  "signature": "kJcpIs2jd805ilGm5J8EL0tfv8j8MPSVxD0iLTxeKBmc7y7WZoJwGTYpOaqV8jHf/z7ftUexMzXsLKH6KhNJZpDk4OLQEoadsxFYvVvxZedBWO/sniTp40S73gs15syGGM450TwLytxZe0VmdoYjMbeQbiITxbQHjuQ2qzHFpdOkO+cJE5FEveF9249O0CpTE0rpHVXFTW8cdj22jP0gCvl4jfxWYNSdXFNURJSPO41A/izZxEgIeHm8GM+Kakqdb05lec/P+3XNtMHQEHhNvWNUU5pVAwSkWWG8hm5WY9aIsbJVip5AeYEi2SjQCrNzUkRw3QBRSKSjv+o95tGj1DubHeartd5NcOBEA2rpDzyOTR32+/sOFKBaxKoLN+uds4h/S5Zl1+XcQS5FUQ19E9Coajkuo/OE2rRocuh0pVCnJbhGScTh8oi+g04k8S9PYajgBcbywh677h8yaMJRx45ANB/SzSeZILS15iZJV3tOkh4pKI9BNsHotHe5usM5"
+  "signature": "f3la/f3NpNRUeZ74BaC8+J5XAmn7Kq5+1vvrjCjLeJ6X5rawzHgaVNAwpFQcCRbS6zEEsX3i4tDSB5kMlTyHJ1BSF7GdlZsTf1MXwNShE6lUN6Ph5SeIMD1mtiI+aSJPRR+fIAQZ4XWAn+9XTuTyCDDVEIlyQsuub27R4mSw+wFAF/NfquLbe5xjcME811wCIqEAT68d4wzTvkIWvhhpfKvCegHLfSFCttsKH+sEDdNMwMZSGwKlP8gZs4+JavCeck4fuljPBeb+yaTnIfPneKPqKi2893NNRk9MISYTwNQaqGEJQFmTt/1/RkniyJqaOfG6el0+eE13y1TKyfBJNnmjUbizVgFJFKtMbRnxEgTNxf0Pyj4k2BwRhykf+HW6aeFLpDc2Mp0/x+eRa4Uts+z5VIPInKZ5vDx7F3hlOWFKQzv1SBkdslwV3u7YRuUEtfkbSGPTJBk96KtlML4augroLBA2f8r4LZ8agpmf8JkKDXziiywsQEJPa5yD0khd"
 }
