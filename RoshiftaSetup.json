@@ -1,10 +1,10 @@
 {
   "python": "python-3.13.11-embed-win32.zip",
   "python_sha256": "eb85bb9e9c9f236a890259269f23e198757281f7ee9c123f96731a88abbe692e",
-  "version": "0.51.0",
+  "version": "0.52.0",
   "launcher": "runtime/Roshifta.exe",
   "launcher_sha256": "fdb200ba976b5f9cfa0344480d4d2b8f19e5da341329af79977baab2afecae4e",
-  "installer_sha256": "370cbd12483fe31a1220f39aa749f6568aa4fc7505ca5caa64a65661f4adef19",
+  "installer_sha256": "ecc4fff49d730aab3bfbc60506228e92ed20901e572ea0975774cff5bccd580f",
   "legacy_python": "python-3.8.10-embed-win32.zip",
   "legacy_python_sha256": "760dc79bcb434ee80b1001a30bb6f798287881851bac6d8137867894d40ef1fc",
   "legacy_launcher_sha256": "afc7c67d6bf6d84c80faddfbd1df26b606c5ed20ff5c68b571b9f86f7109e2c5",
