@@ -1,0 +1,12 @@
+{
+  "payload": {
+    "schema": 1,
+    "version": "0.51.0",
+    "url": "https://github.com/ebnramadan/-roshifta-releases-/releases/download/desktop-v0.51.0/RoshiftaSetup.exe",
+    "size": 25549437,
+    "sha256": "370cbd12483fe31a1220f39aa749f6568aa4fc7505ca5caa64a65661f4adef19",
+    "notes": "Manual updater-trust migration; testing PC first. Guided pharmacy access and identity-preserving recovery.",
+    "mandatory": false
+  },
+  "signature": "Wt3CR2QJdedmqN/cpjG3ipIqMBTDODI5F0c5q/9iLkwi9tZY9udjvfnRF88Sin3pAaCbqgI3KROkwuUh/rEpvFHf+hEVLd62Xf+AyrrZLb85/c4cpvrQ6opNBR2//p8e1OKLiSrrNb2mNNLsPHeHi2RWFuPvvHg02QvAq3EPJq6kEDnFk4ECxKi9PJ/QNrMyeGTcY4ZPir9HUwdpbzkPG5sPKWqAQVySVZj+xCIjdWyeayr1xZxJreEhpjWiP+L6E7sLVYevPUM9XrE47ZabtKY7ilYgrwNRuUG9QlIQhVUvDMiGHK+F8nqnFVqtLMW9VqEiya2rd1DcA6pOxAgPgH3iEKZQFj491dh/WSxsZyDWx67mz2+EdrAO0XJlcZcn2SY2OUUY43ubI6Wfmv5256n6J3WyJpPQRKpDbW/LoAwxwHdT/Tr1X0A2zRMVYHZJZIC6wOv1KdhefSAywQOMF1f+p061IepJCmGMu7sdIya50d7h711OXttmjZCKvCml"
+}
