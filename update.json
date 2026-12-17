@@ -1,12 +1,12 @@
 {
   "payload": {
     "schema": 1,
-    "version": "0.52.1",
-    "url": "https://github.com/ebnramadan/-roshifta-releases-/releases/download/desktop-v0.52.1/RoshiftaSetup.exe",
-    "size": 25553010,
-    "sha256": "f3df23ac88b3f65bf0190d415717ea041c6cc4c192dc02807fffd1d63220c4a4",
-    "notes": "Automatic owner sign-in after creation; clear license status and pharmacy-specific backup validation. Back up before updating.",
+    "version": "0.53.0",
+    "url": "https://github.com/ebnramadan/-roshifta-releases-/releases/download/desktop-v0.53.0/RoshiftaSetup.exe",
+    "size": 25556781,
+    "sha256": "7c7cc7d7704bc62ca36809afbfeac69c63bb40f1b9c19fddcb13925796b21625",
+    "notes": "Startup updates, optional verified Tailscale setup, automatic sign-in return and clearer bilingual licensing. Back up before updating.",
     "mandatory": false
   },
-  "signature": "d7mL78zfpi/HeXMBjFXYrQx69mny+kiayGJ3TXeRie73EmaDWmbqNqXmdL3GvdDaEc5E6CN7f26cJ8YN0q1ZjLMDXkj241cJrAq7mI7IiT8Vpbyg8k8wYWqpzzI6vRUXAo8Bqs3hQ0ufXojXHkzCvFu7Yil2TNGf3I7aD7bdd4t9fEcsZY0BJVrcfLIKjnKctMe2COCAAw/0ssIUpxfg9wDuIV3rhrDiwXy0X7dbBu0mdaPkT5ObFJ6jNagr1OJIUh75v5LRo/PAnKv2nVs7bWFOiZb4WtJCMZfMuYDO5Y5zqqtf0KYGuAiK38X3Xprj9avDylmFlaNQWwZ3dAN4r7oY+4Y1rjhgY9et+jIZrJP0iDrrDVhoY/GeFPXl8wbWTVqW60kQvvACe2c2HDJsj2i4KQj01F7LkAzYCsgygJbJyd2C16NPFJSwuHjYiqY7U5Fn4XHqaFI/mUTCvVBWmp8pns5+bx9KqEk8vBCKWJzLZFqH12EikEtFJpfbYxy+"
+  "signature": "kJcpIs2jd805ilGm5J8EL0tfv8j8MPSVxD0iLTxeKBmc7y7WZoJwGTYpOaqV8jHf/z7ftUexMzXsLKH6KhNJZpDk4OLQEoadsxFYvVvxZedBWO/sniTp40S73gs15syGGM450TwLytxZe0VmdoYjMbeQbiITxbQHjuQ2qzHFpdOkO+cJE5FEveF9249O0CpTE0rpHVXFTW8cdj22jP0gCvl4jfxWYNSdXFNURJSPO41A/izZxEgIeHm8GM+Kakqdb05lec/P+3XNtMHQEHhNvWNUU5pVAwSkWWG8hm5WY9aIsbJVip5AeYEi2SjQCrNzUkRw3QBRSKSjv+o95tGj1DubHeartd5NcOBEA2rpDzyOTR32+/sOFKBaxKoLN+uds4h/S5Zl1+XcQS5FUQ19E9Coajkuo/OE2rRocuh0pVCnJbhGScTh8oi+g04k8S9PYajgBcbywh677h8yaMJRx45ANB/SzSeZILS15iZJV3tOkh4pKI9BNsHotHe5usM5"
 }
