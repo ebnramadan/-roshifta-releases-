@@ -1,37 +1,27 @@
-# Roshifta 0.54.0 — simpler daily work and safe required updates
+# Roshifta 0.55.0 — guided setup and clearer account context
 
-## Google sign-in
+- Google sign-in attempts to open the account chooser from the first app action. Valid identity is reused only for the same pending handoff; explicit switching, loading and clear redirect/popup fallback are retained. The app advances only after verified authorization.
+- The setup header and ordinary license badge show the verified pharmacy owner's Google email and license status. Unverified license state is labeled pending, and account switching clears stale context.
+- Simple is the default appearance for new/missing preferences; deliberately saved Colorful choices remain. Catalogue refresh stays manual by default. Automatic licensing, required-update checks, backups and operational synchronization are unchanged.
+- Setup & preferences is available from the top bar. It prefills current choices, allows review of recommended settings, and applies changes only after Save. Cancel keeps existing choices. Pharmacy-wide changes remain owner-only; opening setup never recreates a pharmacy or resets records.
+- Short spotlight guides cover sales, purchases and receipts, with dimming, an animated pointer, Back/Next/Skip, Escape, replay, reduced motion and English/Arabic layouts. New pharmacies get a guide chooser by default; existing completed/dismissed preferences are retained. Tours do not perform transactions or printing.
+- Purpose-based labels use Roshifta Medicine Catalogue, Roshifta Private Connect and Roshifta Pharmacy Hub. Provider names, source attribution and license information remain available where needed for support, configuration and installation.
+- The licensing and updater modules are selectively compiled for both embedded 32-bit Python runtimes. Protected payloads omit their readable source/bytecode; installation cleans old copies. The rest of the application is not claimed secret or tamper-proof. Existing license checks, offline rules and both trust keys remain in place; no compiler or new paid service is needed on pharmacy PCs.
 
-Next opens the secure sign-in window immediately with a loading message, avoiding a second Continue with Google click in Roshifta. The app polls automatically, checks again when focus/visibility returns, and advances only after verified authorization. A bounded pending handoff is retained in the local protected vault so reloading the app page or restarting the coordinator can resume it without starting another Google session. The chosen setup/recovery journey is retained in the browser session. Completed/expired handoffs do not automatically restart. Browser popup restrictions still require the user to allow the window; no authorization is bypassed.
+## Safe update and remaining owner checks
 
-## Header and Settings
+This release is optional. Clients 0.51.0 and later can use the normal updater; 0.50.0 and earlier need one manual in-place trust-bootstrap installation. Test on the testing PC first. Save a fresh external backup and exit Roshifta before the production pharmacy update. Install over the existing version under the same Windows account. Do not uninstall, reset registration or delete records. Verify stock, sales, balances, shifts, staff access, licensing and printers afterward. Stop if first-time setup appears unexpectedly.
 
-The header gives pharmacy identity, current shift status and Start/Close shift controls a clear hierarchy; language, notifications, license and profile remain available. Existing opening-cash, closing-count, permissions, stocktaking and unsaved-work safeguards are reused. Refresh is in the profile menu. Account & license opens the same dialog from Settings and the header; the duplicate inline target is removed.
+Windows publisher/Authenticode signing remains unavailable. Actual Google/browser-provider behavior, physical printer feed/alignment, owner-PC antivirus/startup behavior and Windows 7/8 machine compatibility remain owner checks. The legacy runtime is a compatibility preview. Optional Private Connect still identifies its separate Tailscale installation and requires explicit account/network configuration.
 
-Settings is grouped by task: Pharmacy, Sales & shifts, Printing, Appearance & language, Account & license, Connections, Backup & updates, and Advanced. Search finds settings inside closed groups. Colorful is the default when no appearance preference was saved; an explicitly saved Simple preference is retained. New pharmacy details offer recommended settings or manual customization before creation. Recommended settings do not recreate an existing pharmacy or replace its records.
+No real pharmacy data/registration was used for testing; no trust key rotated, billing plan upgraded or Drive file changed. Older release assets remain unchanged.
 
-## Separate receipt printing
+Windows validation run 50491144315 passed at 6f803f0c33bc95b584485254becfbec64c4a1c84, including compilation/smoke of both native ABIs, actual embedded/installed native imports, attested source regressions from run 50489138237, vendor hash/publisher verification, installation/runtime, updater handoff and 0.50.0 data-preserving migration. Local native, compiled-core, browser and Worker/D1 integration checks passed.
 
-Receipt and barcode-label printers have independent saved names and options. Receipts support 58/80 mm thermal paper and optional direct Windows raster printing through the existing bounded, durable print-job bridge. Direct printing is off initially. Choosing/saving a printer does not print. When direct printing is off, or after an explicit fallback on failure, select the receipt printer in the system dialog. Receipt content retains Arabic/English, totals and insurance information. Physical driver/paper feed and alignment still require an owner check on the actual printers.
+The first Windows run passed source regressions and native/runtime/update checks, but exposed a migration-fixture downgrade collision: old 0.50.0 could not remove newer native binaries. The fixture now removes only those binaries before preparing the old installation. A short intermediate attempt stopped at an overly strict attestation that treated an intentionally skipped step as a failure; this was corrected and verified locally. Application/licensing source is unchanged; the final retry attests prior regressions and repeats native build, installer/runtime/update and migration gates.
 
-## Required updates and backup
+Installer SHA-256: `348c51bbb31bb4af6089c3a7645bb86575de439c298976ef4ad73819b06ae5d9`
 
-This release adds the capability; **0.54.0 itself is an optional update**. Future releases are made required only on the owner's explicit instruction, using the signing tool's `--mandatory` option. The required policy is signed with the existing updater key. New clients honor `required_from=0.54.0`; the schema retains `mandatory=false` so earlier clients can still authenticate and download an optional migration update. Clients older than 0.54.0 cannot enforce the new restriction until upgraded.
+Installer size: 25777789 bytes.
 
-Updates are checked hourly while Roshifta runs, independently of the unchanged 24-hour license check-in. An online PC enforces a required release when it receives and verifies the notice, rather than through an instant server push. The local UI polls policy without reloading unsaved forms; backend checks enforce it across tabs and users. Offline PCs learn of new notices after reconnecting and a successful update check. A known required notice remains enforced if a later download/check fails.
-
-The backend admits a cart reference when work begins. Already admitted carts can finish once or be saved as pending without changing stock; their references cannot be reused for a new sale. New carts and opening another pending cart are blocked until updating. Duplicate committed-sale retries still return the original result. The owner can read records, handle existing work, access backups and install the update; staff see an owner-action prompt. Existing purchase drafts and stocktaking must be safely resolved before installation; nothing installs automatically or discards them.
-
-Before installation the owner can create/verify a backup and download the backup archive outside the PC. A required update cannot skip backup even if a client submits a skip request. Backup failure prevents installer launch and permits retry. Normal saved-work confirmation, signed metadata, exact installer hash/size verification and data-preserving helper remain in force.
-
-## Validation and rollout
-
-Native tests cover signed policy/tampering, persisted policy, new-cart rejection, existing-sale completion/idempotency, safe pending archive, reference consumption and compulsory backup. Browser tests cover direct popup return, reload recovery without duplicate authorization, Settings license opening, header shift start/close, independent printer preferences and receipt raster output, policy notice/new-cart blocking, and responsive English/Arabic flows. Windows run 50180274155 passed at ef34ccba21eb34390ac0430fe412db6ebc6ebf49, including full native regressions, actual Tailscale hash/publisher verification, installer/runtime, updater handoff and 0.50.0 data-preserving migration. 36 targeted native checks, financial/printing regressions, Worker/D1/desktop integration and real browser flows passed locally. Physical driver/paper/UAC checks remain owner checks.
-
-Tests use fictional pharmacies only. Existing registration, sales, stock, license usage, licensing signer and updater trust are preserved. No backend/Worker/schema or Hosting deployment is needed for this desktop-only batch. No Drive upload or billing upgrade. Test on the testing PC first, then save a fresh external backup before upgrading the single production pharmacy.
-
-Installer SHA-256: `5a0ffaa86a6838d58e3df0de708d05451c801cd673003dbe1b2684dd63cfd499`
-
-Installer size: 25559232 bytes.
-
-[Windows validation](https://github.com/ebnramadan/pharamcyapp/actions/runs/50180274155).
+[Windows validation](https://github.com/ebnramadan/pharamcyapp/actions/runs/50491144315).

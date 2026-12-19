@@ -1,12 +1,12 @@
 {
   "payload": {
     "schema": 1,
-    "version": "0.54.0",
-    "url": "https://github.com/ebnramadan/-roshifta-releases-/releases/download/desktop-v0.54.0/RoshiftaSetup.exe",
-    "size": 25559232,
-    "sha256": "5a0ffaa86a6838d58e3df0de708d05451c801cd673003dbe1b2684dd63cfd499",
-    "notes": "Automatic Google resume, header shift controls, grouped Settings, separate receipt printer and safe future required updates. This release is optional. Back up before updating.",
+    "version": "0.55.0",
+    "url": "https://github.com/ebnramadan/-roshifta-releases-/releases/download/desktop-v0.55.0/RoshiftaSetup.exe",
+    "size": 25777789,
+    "sha256": "348c51bbb31bb4af6089c3a7645bb86575de439c298976ef4ad73819b06ae5d9",
+    "notes": "Guided core workflows, Simple defaults, owner email/license header, safer preferences, smoother Google handoff and selectively compiled licensing/update core. Optional release; back up before updating.",
     "mandatory": false
   },
-  "signature": "f3la/f3NpNRUeZ74BaC8+J5XAmn7Kq5+1vvrjCjLeJ6X5rawzHgaVNAwpFQcCRbS6zEEsX3i4tDSB5kMlTyHJ1BSF7GdlZsTf1MXwNShE6lUN6Ph5SeIMD1mtiI+aSJPRR+fIAQZ4XWAn+9XTuTyCDDVEIlyQsuub27R4mSw+wFAF/NfquLbe5xjcME811wCIqEAT68d4wzTvkIWvhhpfKvCegHLfSFCttsKH+sEDdNMwMZSGwKlP8gZs4+JavCeck4fuljPBeb+yaTnIfPneKPqKi2893NNRk9MISYTwNQaqGEJQFmTt/1/RkniyJqaOfG6el0+eE13y1TKyfBJNnmjUbizVgFJFKtMbRnxEgTNxf0Pyj4k2BwRhykf+HW6aeFLpDc2Mp0/x+eRa4Uts+z5VIPInKZ5vDx7F3hlOWFKQzv1SBkdslwV3u7YRuUEtfkbSGPTJBk96KtlML4augroLBA2f8r4LZ8agpmf8JkKDXziiywsQEJPa5yD0khd"
+  "signature": "lV3GjLFgzojN25+wmQY4uq64RHCAKJJSGqaM7xSgfOUVOHEgl02vkB14zVA5S0DvspFzWCZ78/JcCupyIf5SwfHmYyetgZPIKLb7VTv1hSi6CeKnBFyJI3EWWPUFuDD4iWSTduM2zto3yMxyjonxNQDEGxBrQ2ahtGC1i0lliHD7f53J3T8Xzxjz+gkzy2cbSYIS30fCtzCAN8L5HozMiw4v/5L19umiQhqdC1FgHpUJTo8T0UDDaY1yCnkOHB9Sbwr3O8jWVIluwbS48KGp71fE7GB2I5DPq8Po7DHjpAskCzccxNGyWM37Zy0xP3wWOFvSfqSYXr1juia0SFwKWACCl834txQHWtgKGBE9l6IarskvdMAeJvZCa+k0J6Efe8ZeuDgpB2/MefHicC6f9O45QvOgtDObKQWExnceDsDt9w+bDh1yKcVCBlDKQ6HHx+SgUH6JP59V/eOq4nDIixSKwHQooPgVMGw/NuPpFVTDa0+sX8k7OhNeXDsEa/O9"
 }
