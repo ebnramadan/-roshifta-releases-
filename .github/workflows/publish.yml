@@ -1,48 +1,78 @@
 name: Publish verified Windows release
 on:
-  push:
-    branches: [release-staging]
+  workflow_dispatch:
+    inputs:
+      installer_url:
+        description: Short-lived file-specific URL of the exact verified installer
+        required: true
+        type: string
 permissions:
   contents: write
 jobs:
   publish:
     runs-on: ubuntu-latest
+    timeout-minutes: 12
     steps:
       - uses: actions/checkout@v4
-      - name: Validate signed metadata and release bytes
+        with:
+          ref: release-staging
+      - name: Verify signed metadata before downloading
         run: |
           python3 - <<'PY'
-          import base64,hashlib,json,os,re,zipfile
+          import base64,json,os,re
           from pathlib import Path
           envelope=json.loads(Path('update.json').read_text());p=envelope['payload'];v=p['version']
+          assert os.environ['GITHUB_REPOSITORY']=='ebnramadan/-roshifta-releases-'
           assert re.fullmatch(r'\d{1,4}\.\d{1,4}\.\d{1,4}',v)
           assert p['schema']==1 and p.get('mandatory',False) is False
-          assert os.environ['GITHUB_REPOSITORY'] in {'ebnramadan/-roshifta-releases-','ebnramadan/roshifta-latest-preparation'}
-          expected='https://github.com/ebnramadan/-roshifta-releases-/releases/download/desktop-v'+v+'/RoshiftaSetup.exe'
-          assert p['url']==expected
-          exe=Path('RoshiftaSetup.exe').read_bytes()
-          assert len(exe)==p['size'] and len(exe)<=100*1024*1024 and exe[:2]==b'MZ'
-          assert hashlib.sha256(exe).hexdigest()==p['sha256']
-          zname='Roshifta-'+v+'-Windows.zip'
-          with zipfile.ZipFile(zname) as z:
-              assert z.testzip() is None
-              assert set(z.namelist())=={'RoshiftaSetup.exe','RoshiftaSetup.json','Start-here.txt','Owner-setup-left.txt','Release-notes.md'}
-              assert hashlib.sha256(z.read('RoshiftaSetup.exe')).hexdigest()==p['sha256']
+          assert p['url']=='https://github.com/ebnramadan/-roshifta-releases-/releases/download/desktop-v'+v+'/RoshiftaSetup.exe'
+          assert type(p['size']) is int and 0<p['size']<=100*1024*1024
+          assert re.fullmatch('[a-f0-9]{64}',p['sha256'])
           Path('manifest-canonical.json').write_bytes(json.dumps(p,sort_keys=True,separators=(',',':'),ensure_ascii=True).encode('ascii'))
           Path('manifest.sig').write_bytes(base64.b64decode(envelope['signature'],validate=True))
-          Path('SHA256SUMS.txt').write_text('\n'.join(hashlib.sha256(Path(n).read_bytes()).hexdigest()+'  '+n for n in ['RoshiftaSetup.exe',zname,'update.json'])+'\n')
-          with open(os.environ['GITHUB_ENV'],'a') as f:f.write('RELEASE_VERSION='+v+'\n')
+          with open(os.environ['GITHUB_ENV'],'a') as output:output.write('RELEASE_VERSION='+v+'\n')
           PY
           openssl dgst -sha256 -verify update-public-key.pem -signature manifest.sig manifest-canonical.json
+      - name: Download only the verified file and construct release archive
+        env:
+          INSTALLER_URL: ${{ inputs.installer_url }}
+        run: |
+          python3 - <<'PY'
+          import hashlib,json,os,zipfile
+          from pathlib import Path
+          from urllib.parse import urlsplit
+          from urllib.request import Request,build_opener,HTTPRedirectHandler
+          class NoRedirect(HTTPRedirectHandler):
+              def redirect_request(self,*args,**kwargs):return None
+          url=os.environ['INSTALLER_URL'];parsed=urlsplit(url)
+          assert parsed.scheme=='https' and parsed.hostname in {'release-assets.githubusercontent.com','objects.githubusercontent.com'}
+          assert parsed.username is None and parsed.password is None and parsed.port in (None,443)
+          p=json.loads(Path('update.json').read_text())['payload'];v=p['version']
+          with build_opener(NoRedirect).open(Request(url),timeout=90) as response:
+              with Path('RoshiftaSetup.exe').open('wb') as output:
+                  total=0;digest=hashlib.sha256();magic=b''
+                  while True:
+                      chunk=response.read(1024*1024)
+                      if not chunk:break
+                      if not total:magic=chunk[:2]
+                      total+=len(chunk);assert total<=p['size'];digest.update(chunk);output.write(chunk)
+          assert total==p['size'] and digest.hexdigest()==p['sha256'] and magic==b'MZ'
+          metadata=json.loads(Path('RoshiftaSetup.json').read_text());assert metadata['version']==v
+          zname='Roshifta-'+v+'-Windows.zip'
+          with zipfile.ZipFile(zname,'w',compression=zipfile.ZIP_DEFLATED) as archive:
+              for name in ['RoshiftaSetup.exe','RoshiftaSetup.json','Start-here.txt','Owner-setup-left.txt','Release-notes.md']:archive.write(name,name)
+          Path('SHA256SUMS.txt').write_text('\n'.join(hashlib.sha256(Path(name).read_bytes()).hexdigest()+'  '+name for name in ['RoshiftaSetup.exe',zname,'update.json'])+'\n')
+          print('Exact installer verified; release archive constructed. Binaries are not committed to Git.')
+          PY
       - name: Upload binaries, then publish the update feed
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           tag="desktop-v${RELEASE_VERSION}"
-          if gh release view "$tag" --json isDraft >/tmp/release-state.json 2>/dev/null; then
-            python3 -c 'import json; assert json.load(open("/tmp/release-state.json"))["isDraft"], "A published release is immutable"'
+          if gh release view "$tag" --json isDraft >release-state.json 2>/dev/null; then
+            python3 -c 'import json; assert json.load(open("release-state.json"))["isDraft"], "A published release is immutable"'
           else
-            gh release create "$tag" --target main --draft --title "Roshifta ${RELEASE_VERSION} preview" --notes-file RELEASE-NOTES.md
+            gh release create "$tag" --target main --draft --title "Roshifta ${RELEASE_VERSION}" --notes-file RELEASE-NOTES.md
           fi
           gh release upload "$tag" RoshiftaSetup.exe "Roshifta-${RELEASE_VERSION}-Windows.zip" SHA256SUMS.txt --clobber
           gh release upload "$tag" update.json --clobber
