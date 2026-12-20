@@ -1,15 +1,19 @@
 # Roshifta for Windows
 
-## Latest release — 0.56.4
+## Latest release — 0.57.0
 
-[Download RoshiftaSetup.exe](https://github.com/ebnramadan/-roshifta-releases-/releases/latest/download/RoshiftaSetup.exe) · [Release notes and checksums](https://github.com/ebnramadan/-roshifta-releases-/releases/tag/desktop-v0.56.4)
+[Download RoshiftaSetup.exe](https://github.com/ebnramadan/-roshifta-releases-/releases/latest/download/RoshiftaSetup.exe) · [Full changes, scenarios and checksums](https://github.com/ebnramadan/-roshifta-releases-/releases/tag/desktop-v0.57.0)
 
-Simple mode separates cart medicine names with a soft rose tint, leaving prices and controls neutral. New Purchase alternates white and pale green rows, adds clearer separators and highlights the row being edited. The reference green brand palette and locally bundled fonts remain. Saved appearance preferences, printed labels, calculations, stock and permissions are unchanged.
+**Required update for 0.54.0+ clients after they receive the signed policy.** Finish or save the current admitted cart; new carts then pause until updating. Finish phone stocktaking sessions, close ALL open shifts, make an external backup and let the owner confirm installation. There is no automatic installation. Older binaries need their shifts closed manually before confirmation; the new updater also enforces this check. Earlier trust-migration versions retain their manual installation requirements.
 
-Full Windows verification passed without source-regression reuse, including both native runtimes, installed Edge creation/login/checkout/receipt editing, installer, secure connections, stocktaking, updater and older-version migration. The actual released 0.56.3 updater authenticated and downloaded the exact public installer.
+This release completes the workflow/settings update: aligned Payment method → Sale discount % → Cash received row, red payment accents and fluid checkout; consistent account cards and compact customer actions; one purchase workflow with Local/Imported required, separate Origin column, centred Total/Units per box and compact label badges; removed Legacy box correction; separate Pages/Features with backend enforcement; five colour palettes; grouped settings/printing with save feedback; newest closed-shift reporting; compact header version/update controls; and new-install startup/backup-location choices.
 
-Optional in-place update. Back up externally, close Roshifta and update under the same Windows account. Test your testing PC before production. Do not uninstall, reset registration, recreate a pharmacy or delete records. Resolve/close phone stocktaking sessions before updating. Physical Google sign-in, printers, phone camera/Wi-Fi/firewall and antivirus remain owner pilot checks.
+Monthly EGP333 is renewed through support/admin, with no automatic payment charge. Existing annual entitlements, stock/sales history, saved preferences, printer sizes, startup opt-outs and backup destinations are retained. Existing pharmacies do not need resetting or registration recreation.
 
-Only the latest release is public; preceding versions are preserved privately. Application source is maintained separately. Installers are release assets, not Git source files. Use **Settings → App updates → Check for updates** in Roshifta. Existing licensing policy and signing trust are retained. No Drive upload or paid-plan change.
+Full Windows validation passed without source-regression reuse, including both native runtimes, installed Edge workflows, financial/permission checks, first-install startup and opt-out preservation, installer/updater and private older-version migration. The actual released 0.56.4 updater enforced the required policy and downloaded the exact authenticated installer. The matching licensing API and both Hosting pages are deployed and verified.
 
-Installer SHA-256: `8f4a5b6816479e5ae3993e69f4b67c01551e92b4eb12f720fbbf4126a9c418af`
+Test your testing PC before production. Install in place under the same Windows account. Do not uninstall, reset registration or delete pharmacy records. Physical Google sign-in, printers, camera/Wi-Fi/firewall and antivirus remain owner pilot checks.
+
+Only the latest release is public; preceding versions are preserved privately. Application source is maintained separately. Installers are release assets, not Git source files. In Roshifta, use **Settings → App updates → Check for updates**. Existing signing trust is retained. No Drive upload or paid-plan upgrade.
+
+Installer SHA-256: `5536dfd3d97eb6e1ffc84469711de8b013d8432d874dd5f64e02c953141cf0cb`
