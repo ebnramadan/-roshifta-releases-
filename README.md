@@ -1,17 +1,17 @@
 # Roshifta for Windows
 
-## Latest release — 0.56.1
+## Latest release — 0.56.2
 
-[Download RoshiftaSetup.exe](https://github.com/ebnramadan/-roshifta-releases-/releases/latest/download/RoshiftaSetup.exe) · [Release notes and checksums](https://github.com/ebnramadan/-roshifta-releases-/releases/tag/desktop-v0.56.1)
+[Download RoshiftaSetup.exe](https://github.com/ebnramadan/-roshifta-releases-/releases/latest/download/RoshiftaSetup.exe) · [Release notes and checksums](https://github.com/ebnramadan/-roshifta-releases-/releases/tag/desktop-v0.56.2)
 
-Fixes the blank main screen after pharmacy creation or login. Setup now labels the field Superuser Name. Do not recreate the pharmacy or delete its records. The real installed Windows browser flow passed recommended-settings creation, auto-login, core navigation, logout and password login.
+Audited sales-receipt editing is off by default. The superuser can enable it in **Settings → Sales & shifts → Sales receipt editing** and grant **Edit sales receipts** to individual staff. Correct ordinary unreturned receipts with a reason and review: items, quantities, prices, discounts and payment. Original receipt identity stays; full before/after history records the correction. Returned and wallet/debt/insurance receipts have guarded correction routes.
 
-Premium mobile stocktaking lets staff join over pharmacy Wi-Fi, sign in with their permitted staff accounts, scan barcodes or search medicines, and review expiry/pack quantities. Phone submissions wait for PC supervisor approval; ready-only bulk approval and conflict safeguards are included. Pharmacy Network and mobile stocktaking are Premium. Ordinary PC stocktaking remains Free.
+PC setup for Premium mobile stocktaking now has short Arabic/English screens: prepare, agree/connect, automatic progress and scan QR. Network overrides and technical information stay under optional details. Staff use permitted accounts; only PC supervisor approval changes stock. Ready-only bulk approval and expiry/pack review are included. Pharmacy Network and mobile stocktaking are Premium; ordinary PC stocktaking remains Free. The medicine source is named Catalogue.
 
-This optional release passed Windows regressions, both native runtimes, embedded HTTPS, installation, updater handoff and a data-preserving older-version migration. The released 0.56.0 updater authenticated and downloaded the exact public installer. Existing records, licensing and signing trust are retained.
+This optional release passed full Windows financial/source regressions, both native runtimes, embedded HTTPS, installation, actual installed-browser creation/login/navigation/receipt editing, updater handoff and data-preserving older-version migration. The released 0.56.1 updater authenticated and downloaded the exact public installer. Existing records, licensing and signing trust are retained.
 
-Test on the testing PC and a phone first. Back up the production pharmacy and finish mobile sessions before updating in place. Do not uninstall or reset live records. Physical phone camera/Wi-Fi/firewall behavior remains an owner pilot. Internet is needed for certificate setup/renewal and ordinarily DNS lookup; counts stay on the pharmacy network. Mobile hosting requires the modern Windows 10/11 runtime.
+Back up externally and test your testing PC first. Close Roshifta, then update in place under the same Windows account. Do not uninstall, reset registration, recreate a pharmacy or delete records. Finish mobile sessions before updating. Actual Google sign-in, printers, phone camera/Wi-Fi/firewall and antivirus behavior remain owner pilot checks. Mobile hosting requires Windows 10/11; certificate setup/renewal needs internet. Counts stay on the pharmacy network.
 
 Only the latest release is public; previous versions are preserved privately. Application source is maintained separately. Installers are release assets, not Git source files. In Roshifta, use **Settings → App updates → Check for updates**.
 
-Installer SHA-256: `9e0d1362b76b31316af6ab41e9f398b3849edb208fb32f11a34ac393ba197c0a`
+Installer SHA-256: `52c69ed055e57abaa35bcf65b4998294d99f6ea85e00ce741d153d07af3c5e8f`
