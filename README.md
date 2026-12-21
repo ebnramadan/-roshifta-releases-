@@ -1,19 +1,17 @@
 # Roshifta for Windows
 
-## Latest release — 0.57.1
+## Latest release — 0.58.0
 
-[Download RoshiftaSetup.exe](https://github.com/ebnramadan/-roshifta-releases-/releases/latest/download/RoshiftaSetup.exe) · [Full changes and checksums](https://github.com/ebnramadan/-roshifta-releases-/releases/tag/desktop-v0.57.1)
+[Download RoshiftaSetup.exe](https://github.com/ebnramadan/-roshifta-releases-/releases/latest/download/RoshiftaSetup.exe) · [Changes and checksums](https://github.com/ebnramadan/-roshifta-releases-/releases/tag/desktop-v0.58.0)
 
-**Required update for capable 0.54.0+ clients after receiving the signed policy.** Finish or archive your current cart, save purchase rows and phone drafts, close stocktaking and ALL shifts, back up externally and let the owner confirm installation. No automatic installation. Earlier trust-migration versions keep their manual installation requirements.
+Required update for capable 0.54.0+ clients after receiving the signed policy. Finish/archive carts and corrections, resolve pending saves, save purchase/phone drafts, close stocktaking and all shifts, back up externally and let the owner install. No automatic installation. Test your testing PC first; install in place under the same Windows account. Never clear browser data, delete records or recreate the pharmacy to recover access.
 
-Roshifta now checks the local server before opening the reliable direct address, handles parallel page connections and provides bilingual Retry recovery even if a startup file stalls. Save work in old-address tabs before upgrading; browser-only unsaved entries are not automatically moved between addresses. You may need to sign in again. Never clear browser data, delete records or recreate a pharmacy to recover access.
+Includes linked Checkout receipt corrections and resumable drafts with immutable history; optional grey/white tables, palette hover/selection and red return badges; grouped bilingual pharmacy/user header and Free WhatsApp subscription contact; fixed red Start shift/payment accents; collapsible Barcode settings; automatic return allocation with hidden internal batch IDs; and disabled direct batch adjustment. Mobile stocktaking uses Invite phones, People & log, Review counts and Finish, with refresh, an active indicator, bulk ready approvals and guarded completion.
 
-Includes actual palette previews in setup and Settings; palette-consistent checkout and purchase highlights; a pharmacy/personal welcome header; empty basket artwork; a compact purchase × and clearer Create New Medicine action; purchase rows/footer in document flow; unobscured global alerts with Update now; successful app checks every 24 hours (failed attempts retry hourly, manual checks immediate); and a compact Free-plan WhatsApp subscription contact. Opening WhatsApp never sends a message or changes a plan automatically.
+Startup verifies roshifta.localhost and uses bounded direct-loopback fallback. Browser-only old-address drafts remain at that address until saved. A new origin can require existing staff sign-in. Update installation lists actual saved blocking shifts for owner review with counted cash and a reason. No automatic closure or stock changes. Daily app checks and prior palette/purchase/empty-basket/update-notice improvements remain.
 
-Existing settings, stock/sales history, paid entitlements, startup opt-outs, printing choices and backup destinations are retained. The Monthly EGP333 offer remains support-renewed, with no automatic payment charge. No new cloud service, billing upgrade, signing-root change or Drive upload.
+Existing records, settings, paid entitlements, both trust keys, startup opt-outs, printer settings and backup destinations are retained. No new cloud service, billing upgrade, automatic payment/message or Drive change.
 
-Full Windows validation passed without source-regression reuse, including both native runtimes, installed Edge/financial/permission flows, repeated startup/reload and parallel requests, actual palette/alert/purchase-button geometry, startup opt-out preservation, installer/updater and private older-version migration. The actual released 0.57.0 updater enforced the required policy and authenticated/downloaded these exact bytes.
+Complete source/financial Windows validation passed. The final display-only purchase-column change attested those unchanged regressions; both native builds and all exact final installer/browser/updater/migration checks ran again. The Code / barcode purchase column is hidden, while barcode lookup and purchase saving remain available. The actual 0.57.1 updater authenticated and downloaded the exact package. Physical PC/antivirus, real Google sign-in, printer and phone/Wi-Fi/firewall checks remain owner pilot work. Only the latest release is public; previous complete packages are privately preserved. Application source is maintained separately.
 
-Test your testing PC before production. Install in place under the same Windows account. Physical Google sign-in, printer alignment, camera/Wi-Fi/firewall and antivirus remain owner pilot checks. Only the latest release is public; previous complete packages are preserved privately. Application source is maintained separately. Installers are release assets, not Git source files.
-
-Installer SHA-256: `ea9ffda96074dd95067fed3798e93c2b29913396fc67f276328f444298d38991`
+Installer SHA-256: `f17f132ef753b4987571a649210f95e24905751f782232c2e34ede7b697cc4cf`
