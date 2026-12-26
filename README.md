@@ -1,13 +1,13 @@
 # Roshifta for Windows
 
-## Latest release — 0.62.0
+## Latest release — 0.63.0
 
-[Download RoshiftaSetup.exe](https://github.com/ebnramadan/-roshifta-releases-/releases/latest/download/RoshiftaSetup.exe) · [Changes and checksums](https://github.com/ebnramadan/-roshifta-releases-/releases/tag/desktop-v0.62.0)
+[Download RoshiftaSetup.exe](https://github.com/ebnramadan/-roshifta-releases-/releases/latest/download/RoshiftaSetup.exe) · [Changes and checksums](https://github.com/ebnramadan/-roshifta-releases-/releases/tag/desktop-v0.63.0)
 
-Dedicated network requests page, safe failed-request recovery, one-step Approve and send, local/network search tabs, search progress and source verification. Compact profile with language, Exit/Restart, clearer update blockers and independent staff loading. Tailscale default with opt-in legacy setup, controlled server restart and encrypted central recovery backups. Restored hosts remain stopped until reviewed; operational pharmacy stock is not rolled back. Upgrade/restart the central host and both pharmacy PCs before using the new flow.
+Approved V1: native Pharmacies workspace, explicit shared-product review/publication/import, staff permissions, host-only network administration, units-only compatible stock requests, synchronization safeguards, diagnostics and audit. Personal Appearance and an ordered initial/profile menu, improved notifications and palette-aware controls. Full Network Refresh, Upon approval and V2 recovery remain deferred. Existing EG Drug price approval is unchanged.
 
-Required update for capable 0.54.0+ clients after signed policy arrives. Save/archive work, resolve pending outcomes, close shifts/stocktaking, keep an external verified backup and let the owner install in place under the same Windows account. Test your testing PC first. No automatic installation. Never delete records or recreate the pharmacy to recover access.
+Back up externally, resolve pending outcomes, save/archive work and close shifts/stocktaking before owner installation. Upgrade the host first, then all pharmacy PCs, using existing Windows accounts and records. Older clients pause network writes until upgraded. Test the testing PC first. No automatic installation; never reset records or recreate the pharmacy to recover access.
 
-Existing data, settings, paid plans, trust keys and audited ordinary receipt Archive/cart safeguards remain. Full Windows checks passed without regression reuse, including both native ABIs, installed Edge, installer/updater and private migration. Exact public assets and actual released 0.61.0 updater download were verified. Physical printer/scanner/driver, PC/antivirus, real Google and phone/Wi-Fi/firewall remain owner pilot checks. No Drive/billing/cloud-service changes. Only the latest release is public; complete preceding packages are privately preserved.
+Full fresh Windows checks passed without regression reuse, including both native ABIs, installed Edge, exact stock-conserving two-PC flow, diagnostic recording, installer/updater and private migration. Exact public assets and the released 0.62.0 updater download are verified. Existing local records/history, paid plans and trust roots remain. Physical hardware, Tailscale, Google and printer/phone checks remain owner pilot work. No Drive, billing or cloud-service changes. Only the latest release is public; complete preceding packages are privately preserved.
 
-Installer SHA-256: `d05223ea3826fa11a29dfaa76b2fa377fe74fcc17fe39aa35bef74bede31dc18`
+Installer SHA-256: `ba6ad881c950db66f8f0162c22d476d2fdf8ae48d78fe41912a7ec9ae908eeb8`
