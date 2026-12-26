@@ -1,0 +1,5 @@
+Roshifta 0.64.0 — OPTIONAL update
+
+Install when convenient. Compatible with 0.63.0 network peers; no forced coordinated upgrade. Back up externally, save/archive work, resolve pending outcomes and close shifts/stocktaking before owner installation. Use existing Windows accounts and records.
+
+Cached product matching, readable comparisons, complete product categories and Master Database, durable background Saving Queue, source unlink/barcode fixes and improved reachability diagnostics. Full Refresh and Upon approval remain Coming soon.

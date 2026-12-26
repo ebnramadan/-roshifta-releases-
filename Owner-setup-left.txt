@@ -1,0 +1,1 @@
+Optional update; keep using 0.63.0 until ready. Preserve an external verified backup and finish work before installation. No data reset, reseeding, rematching or service/account changes. Older peers may not report the additional local product details. Physical Tailscale/network/hardware checks remain owner pilot work.

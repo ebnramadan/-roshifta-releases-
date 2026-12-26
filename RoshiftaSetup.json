@@ -1,0 +1,79 @@
+{
+  "protected_modules": {
+    "modules": [
+      "plan_access",
+      "updater"
+    ],
+    "python_abis": [
+      "cp313-win32",
+      "cp38-win32"
+    ],
+    "source_removed": true,
+    "bundles": {
+      "modern": {
+        "notice": {
+          "file": "NATIVE-CORE-NOTICE.txt",
+          "sha256": "8d96dd0f36dcbd88f9eaa197c15fc5731a11d801ce064a2fb4186f90f5ca1342"
+        },
+        "cython": "3.0.12",
+        "schema": 1,
+        "python": [
+          3,
+          13
+        ],
+        "platform": "win32",
+        "bits": 32,
+        "functional_smoke_passed": true,
+        "modules": {
+          "plan_access": {
+            "file": "plan_access.cp313-win32.pyd",
+            "sha256": "0e5a29dbfcc9343a4a8df9c0893cacb0553aeae02bfe15965d06c71d08c2c3e6",
+            "source_sha256": "7ee37839a0e808b22451b90416ba790df9058dc63621a1b65b17f61e99198aba"
+          },
+          "updater": {
+            "file": "updater.cp313-win32.pyd",
+            "sha256": "9f5ed2bb371103ed9a42113dccc1a82915c9657b5ae89b4281c02e548a0a410a",
+            "source_sha256": "052755382cf7456c5f389eb589a63a97fb5a5c45032f94e92fa60f05c3ebae57"
+          }
+        }
+      },
+      "legacy": {
+        "notice": {
+          "file": "NATIVE-CORE-NOTICE.txt",
+          "sha256": "8d96dd0f36dcbd88f9eaa197c15fc5731a11d801ce064a2fb4186f90f5ca1342"
+        },
+        "cython": "3.0.12",
+        "schema": 1,
+        "python": [
+          3,
+          8
+        ],
+        "platform": "win32",
+        "bits": 32,
+        "functional_smoke_passed": true,
+        "modules": {
+          "plan_access": {
+            "file": "plan_access.cp38-win32.pyd",
+            "sha256": "e1885325491fb6eec9194b3b769ca3baec09d488f2adf14b0b80b867ee4f11b8",
+            "source_sha256": "7ee37839a0e808b22451b90416ba790df9058dc63621a1b65b17f61e99198aba"
+          },
+          "updater": {
+            "file": "updater.cp38-win32.pyd",
+            "sha256": "48749863fcecb0052d60c0a9d788526ced42b70c008181e33752a5df596043b9",
+            "source_sha256": "052755382cf7456c5f389eb589a63a97fb5a5c45032f94e92fa60f05c3ebae57"
+          }
+        }
+      }
+    }
+  },
+  "python": "python-3.13.11-embed-win32.zip",
+  "python_sha256": "eb85bb9e9c9f236a890259269f23e198757281f7ee9c123f96731a88abbe692e",
+  "version": "0.64.0",
+  "launcher": "runtime/Roshifta.exe",
+  "launcher_sha256": "0ce2058f5de97c660e88b536364e3ca0582fb1377d4875ea39a2242fc1600be9",
+  "installer_sha256": "a02de1eaa1e7c1be9b6839946e35b8271e3cc4ac23bd5d843cbcbaa78f69e38d",
+  "legacy_python": "python-3.8.10-embed-win32.zip",
+  "legacy_python_sha256": "760dc79bcb434ee80b1001a30bb6f798287881851bac6d8137867894d40ef1fc",
+  "legacy_launcher_sha256": "99c6c5556f302c67f64cf7c295d7f588468bd051af5bd53d38dc906b80dfda05",
+  "ucrt_sdk_sha256": "c42e8753aeba8668730aa710af97d28553a6c08c07033c6610c131c1534fcd3e"
+}

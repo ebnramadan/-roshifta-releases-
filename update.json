@@ -1,0 +1,12 @@
+{
+  "payload": {
+    "schema": 1,
+    "version": "0.64.0",
+    "url": "https://github.com/ebnramadan/-roshifta-releases-/releases/download/desktop-v0.64.0/RoshiftaSetup.exe",
+    "size": 30910446,
+    "sha256": "a02de1eaa1e7c1be9b6839946e35b8271e3cc4ac23bd5d843cbcbaa78f69e38d",
+    "notes": "Optional update: faster cached product review, background Saving Queue, readable comparisons, Master Database, source/barcode fixes and clearer connection diagnostics. Install when ready; existing 0.63.0 network peers remain compatible. Back up and finish work before owner installation.",
+    "mandatory": false
+  },
+  "signature": "jwRcEkVNEbQKwOte45una8rAZTTOe/d/7NYZC+zEjPw1BtOt3A2PxoOQ5Dim31pIzl4jIMQsw5y7vEcDdMMNGMez0UBF+8qhJ9oL+M0tqfloN57VI6pushQZAGgIIKvHOlEs1TDFfkG34QQWxmFUkDd97vd7VMpy0r75plFSiT5sONP7uz+8RAckMVfCzCRH5LAjEYcOdKHteyx3xD86n6HUw4YH8M515LRnGe/+tfWoWdMwezuOziSDiKgmvFEp2kprYJMogeLdIYfhAKaE0LA+thBW5tHrNFUTpruXknUKt2u+IF64W30TM5cMi/NWqAH6or34SOupxnnLjhr4BUC717O8OR/WKV37bqm87Q+TKo2GKnoKyZjocwiGRdkRbDoGDcXoUjNI5v4vsi+5Hqyp35uU4nTxLNVPsI/wESQNE/FmQ1HfVtiTND2a7VFj4Nfk5TIbGouk4dso82McOkC21I0Zlr/+Bh+AGXtl9G+GsIPG/DcrplHyD5lORVCu"
+}
