@@ -1,9 +1,9 @@
 # Roshifta for Windows
 
-Latest release: **0.70.0 — optional update**
+Latest release: **0.71.0 — optional update**
 
-[Download installer](https://github.com/ebnramadan/-roshifta-releases-/releases/latest/download/RoshiftaSetup.exe) · [Release notes](https://github.com/ebnramadan/-roshifta-releases-/releases/tag/desktop-v0.70.0)
+[Download installer](https://github.com/ebnramadan/-roshifta-releases-/releases/latest/download/RoshiftaSetup.exe)
 
-Lighter screen loading, paged Inventory, fewer redundant reads and writes, smaller background refreshes and more useful private diagnostics. Checkout retains all product/barcode search; cart and purchase drafts remain intact. Existing stock, financial, backup and permission safeguards remain. Save work, close shifts/stocktaking and keep an external verified backup before owner installation. Physical devices remain owner pilot checks.
+Optional owner-scoped executive Telegram briefings: immediate shift opening/closing, midnight Cairo daily wrap-up, Sunday 9 AM weekly review and offline catch-up. Disabled by default. Existing records and licensing remain intact.
 
-Installer SHA-256: `c41731f18e19965e736a8d57e94e5015cb7d48e94f43d2469180e0d28568f4c5`
+Installer SHA-256: `6fc513f8b9e09fb8c04b897ecf7a4713ae3b5957f937d6a3b861098b497ca382`
