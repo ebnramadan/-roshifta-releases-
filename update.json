@@ -1,0 +1,12 @@
+{
+  "payload": {
+    "schema": 1,
+    "version": "0.79.2",
+    "url": "https://github.com/ebnramadan/-roshifta-releases-/releases/download/desktop-v0.79.2/RoshiftaSetup.exe",
+    "size": 31302054,
+    "sha256": "d6ebbbfbd274afc2b827b292007f2e614f5e1d1ecf691fc9414dff92abb6aba0",
+    "notes": "Settings \u2192 Data \u2192 Health now shows daily local checks, 30 days of results and downloadable diagnostics. New pharmacies start on the record database with optional rollback. Existing pharmacies keep their settings.",
+    "mandatory": false
+  },
+  "signature": "cJuV2Ql7Spr/HbCGiqlmHdUKeuTaRAbLdqTls+vXuiBSfYZKfGkChXhZInbyydSc41Xar8cgs3VrDS2aWMFJp03Oq4coApgmCS/7I+WJpO2ivop0ltaoBXQVczYA5ITzODA+52gMKaYEMoDA2gxb/wtdqa7GfKszlBjlGtxb4fDMQzcXTCVyeuHWkCzchxgpdcuNfkCJLxuyAj6IuaZBtPpM7fXVRRl/JrRia3kCByVs++MDwkF/0XSiHQE21oYhkXncVNY4oMm7Oy76etPsfOcW9SNCHQ6RUUG68IH5j3OmB3sbTMBosoqQL/etm25odlaD+66i4uimdoAi74bmH8AMTPZDe0agxsyzag6djRtY39LIcc/4fM1Dionj736Crr4VgLlk7PxYzjqyIh/+JkG9tkcYaSvHRQ0GmkHToTafvBUSZma90wrjF/6FMpqTJ8xKb7NPHp7RiSMrztfG8sUBp8Zca8xgUFkWqsNvj/OY0wrKjtdyX3ujperdrGVB"
+}

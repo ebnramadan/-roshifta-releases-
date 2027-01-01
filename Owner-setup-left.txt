@@ -1,0 +1,1 @@
+To use WebView2, finish or archive the current cart, choose Application window under Settings and Appearance & language, then reopen Roshifta. Browser remains the default.

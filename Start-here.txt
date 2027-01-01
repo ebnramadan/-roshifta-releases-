@@ -1,0 +1,2 @@
+Roshifta 0.79.2 OPTIONAL update
+Save work, close shifts/stocktaking and keep a verified external backup. Run RoshiftaSetup.exe. Keep the existing pharmacy and data. No reset is required. See Release-notes.md.
